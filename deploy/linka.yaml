@@ -31,3 +31,6 @@ cluster:
   tau_cluster: 0.80        # calibrated by `linka eval clusters`
 director:
   key_env: LINKA_DIRECTOR_KEY
+audio:
+  noise_db: -30            # plan says -35; phone-line noise peaks at about -33 dB in the dataset, -35 finds no silence
+  min_silence_s: 0.35

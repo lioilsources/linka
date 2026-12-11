@@ -1,0 +1,4 @@
+{"id": "e-001", "call": "c-00440", "query": "Dobrý den, modem WX-300 bliká oranžově a nejde internet.", "expected_cluster_key": "A"}
+{"id": "e-002", "call": "c-00445", "query": "Dobrý den, nejde internet ani televize, na modemu oranžová kontrolka.", "expected_cluster_key": "A"}
+{"id": "e-003", "call": "c-00400", "query": "Dobrý den, jsem v Itálii a nejdou mi mobilní data.", "expected_cluster_key": "roaming/nefunguje"}
+{"id": "e-004", "call": "c-00395", "query": "Dobrý den, chtěl bych tarif s neomezenými daty.", "expected_cluster_key": null}

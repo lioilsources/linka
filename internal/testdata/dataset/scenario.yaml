@@ -1,0 +1,11 @@
+day: 2026-12-15
+beats:
+  - {id: B0, title: Klid, kind: fast, st_from: 48600, st_to: 50400, wall_s: 30, note: "Zeptej se zákaznického chatbota: Nejde mi internet, modem bliká oranžově."}
+  - {id: B1, title: Hovor H1, kind: realtime, call: c-00412, st_from: 50700}
+  - {id: B2, title: Zeptej se, kind: static}
+  - {id: B3, title: Zhodnocení, kind: static}
+  - {id: B4, title: Co se stalo potom, kind: static}
+  - {id: B5, title: Hovor H2, kind: realtime, call: c-00431, st_from: 50970}
+  - {id: B6, title: Vlna, kind: fast, st_from: 51060, st_to: 52800, wall_s: 30}
+  - {id: B7, title: Po runbooku, kind: fast, st_from: 52800, st_to: 55800, wall_s: 30}
+  - {id: B8, title: Velký obraz, kind: static}

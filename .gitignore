@@ -14,3 +14,4 @@ recordings/*.jsonl
 !recordings/demo-*.jsonl
 internal/webui/dist/*
 !internal/webui/dist/.keep
+/qa_cache.json

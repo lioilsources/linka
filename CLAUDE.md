@@ -20,7 +20,8 @@ Odchylka od lang.md: žádná. UI texty česky, kód a komentáře anglicky.
 
 ## Struktura
 - `cmd/linka` — vstup a podpříkazy
-- `internal/` — `config`, `db`, `events` (sběrnice, SSE, kazeta), `llm`, `asr`, `embed`, `pipeline`, `assist`, `cluster`, `runbook`, `director`, `api`
+- `internal/` — `config`, `db`, `store`, `events` (sběrnice, SSE, kazeta), `llm`, `asr`, `embed`, `audio`, `pipeline` (analýza, maskování, index, clustery, incident, runbook), `assist`, `rag`, `scenario` (režisér, hero), `seed`, `evalx`, `api`, `webui`, `fakemodels`
+- Backend podrobně: `docs/backend.md`; web: `docs/web.md`
 - `web/` — SvelteKit; `src/lib/source` = `LiveSource` | `ReplaySource`, `src/lib/api` = HTTP | balíček
 - `contracts/` — `events.md`, `api.md`, `dataset.md`, `analysis.schema.json`, `samples.jsonl`
 - `deploy/` — `compose.yaml`, `linka.yaml`; `report/` — měření; `recordings/` — kazety (gitignore kromě vybraných)
@@ -34,3 +35,5 @@ cd web && npm run check && npm run build && npm test
 ## Vývoj
 - Modely: ssh tunel na L40S (`ssh -N -L 8000:… <sandbox-host>`; skutečné adresy jen v `.env`), porty v `INVENTORY.md`. GPU okno jen přes `qctl` (okno `linka-*`, profil B).
 - DB pro vývoj: Postgres v compose na L40S VM, tunel na 15432. Na M2 Docker neběží.
+- Web do binárky: `cd web && npm run build`, pak `go run ./cmd/webdist` (bez `dev/`).
+- Bez GPU okna: `bin/linka fakemodels` + samostatná DB. Integrační test: `LINKA_TEST_DB=<dsn> go test ./internal/seed` (DB se maže).

@@ -1,0 +1,18 @@
+{"topics": [
+  {"id": "vyuctovani", "label": "Vyúčtování a platby", "share": 0.16, "aht_median_s": 300, "issues": [{"key": "vyuctovani/faktura", "label": "Nejasná položka na faktuře"}, {"key": "vyuctovani/platba", "label": "Nespárovaná platba"}]},
+  {"id": "tarif", "label": "Tarif a změny služeb", "share": 0.12, "aht_median_s": 280, "issues": [{"key": "tarif/zmena", "label": "Změna tarifu"}, {"key": "tarif/data", "label": "Dokoupení dat"}]},
+  {"id": "roaming", "label": "Roaming", "share": 0.06, "aht_median_s": 320, "issues": [{"key": "roaming/poplatek", "label": "Reklamace poplatku za roaming"}, {"key": "roaming/nefunguje", "label": "Data v zahraničí nejdou"}]},
+  {"id": "sim_esim", "label": "SIM a eSIM", "share": 0.08, "aht_median_s": 260, "issues": [{"key": "sim_esim/aktivace", "label": "Aktivace eSIM"}, {"key": "sim_esim/ztrata", "label": "Ztráta SIM"}]},
+  {"id": "prenos_cisla", "label": "Přenos čísla", "share": 0.05, "aht_median_s": 290, "issues": [{"key": "prenos_cisla/stav", "label": "Stav přenosu"}, {"key": "prenos_cisla/opt", "label": "Kód OKU"}]},
+  {"id": "internet_porucha", "label": "Domácí internet – porucha", "share": 0.11, "aht_median_s": 380, "issues": [{"key": "internet_porucha/restart", "label": "Výpadek, pomůže restart modemu"}, {"key": "internet_porucha/kabel", "label": "Uvolněný kabel"}]},
+  {"id": "sit_pokryti", "label": "Mobilní síť a pokrytí", "share": 0.07, "aht_median_s": 310, "issues": [{"key": "sit_pokryti/signal", "label": "Slabý signál doma"}, {"key": "sit_pokryti/volte", "label": "Nefunguje VoLTE"}]},
+  {"id": "tv", "label": "TV", "share": 0.06, "aht_median_s": 300, "issues": [{"key": "tv/kanaly", "label": "Chybí kanály"}, {"key": "tv/pin", "label": "Zapomenutý PIN"}]},
+  {"id": "zarizeni_reklamace", "label": "Zařízení a reklamace", "share": 0.08, "aht_median_s": 340, "issues": [{"key": "zarizeni_reklamace/oprava", "label": "Stav opravy"}, {"key": "zarizeni_reklamace/vadny", "label": "Vadný telefon"}]},
+  {"id": "smlouva_vypoved", "label": "Smlouva a výpověď", "share": 0.07, "aht_median_s": 360, "issues": [{"key": "smlouva_vypoved/vypoved", "label": "Výpověď smlouvy"}, {"key": "smlouva_vypoved/prepis", "label": "Přepis smlouvy"}]},
+  {"id": "upominky_blokace", "label": "Upomínky a blokace", "share": 0.06, "aht_median_s": 270, "issues": [{"key": "upominky_blokace/blokace", "label": "Blokace po neplacení"}, {"key": "upominky_blokace/upominka", "label": "Upomínka omylem"}]},
+  {"id": "ostatni", "label": "Ostatní", "share": 0.08, "aht_median_s": 200, "issues": [{"key": "ostatni/info", "label": "Obecný dotaz"}, {"key": "ostatni/prodejna", "label": "Otevírací doba prodejny"}]}],
+ "qa_items": [{"id": "greeting", "label": "Pozdrav a představení"}, {"id": "identity_check", "label": "Ověření totožnosti"}, {"id": "empathy", "label": "Empatie"}, {"id": "clear_steps", "label": "Jasné kroky"}, {"id": "recap", "label": "Shrnutí"}, {"id": "closing", "label": "Rozloučení"}],
+ "regions": [{"id": "praha", "label": "Hlavní město Praha", "weight": 0.127}, {"id": "jihomoravsky", "label": "Jihomoravský kraj", "weight": 0.11}, {"id": "stredocesky", "label": "Středočeský kraj", "weight": 0.13}],
+ "devices": [{"id": "WX-300", "label": "Modem WX-300", "kind": "modem"}, {"id": "WX-200", "label": "Modem WX-200", "kind": "modem"}, {"id": "Fénix 5", "label": "Telefon Fénix 5", "kind": "phone"}],
+ "tariffs": [{"id": "jiskra-neon", "label": "Neon"}, {"id": "jiskra-doma-100", "label": "Jiskra Doma 100"}],
+ "incidents": [{"key": "A", "topic": "internet_porucha", "label": "WX-300 po firmwaru 3.2.1"}, {"key": "B", "topic": "vyuctovani", "label": "Dvojí stržení inkasa"}]}

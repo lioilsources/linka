@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CallAnalysis",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "topic", "issue_signature", "symptoms", "products", "device", "firmware", "resolved",
+    "resolution_type", "resolution_steps", "root_cause", "sentiment", "qa", "next_action", "crm_note",
+    "followup_sms", "pii"],
+  "properties": {
+    "summary": {"type": "string", "maxLength": 500},
+    "topic": {"type": "string", "enum": ["vyuctovani", "tarif", "roaming", "sim_esim", "prenos_cisla",
+      "internet_porucha", "sit_pokryti", "tv", "zarizeni_reklamace", "smlouva_vypoved", "upominky_blokace", "ostatni"]},
+    "issue_signature": {"type": "string", "maxLength": 120},
+    "symptoms": {"type": "array", "maxItems": 3, "items": {"type": "string", "maxLength": 120}},
+    "products": {"type": "array", "maxItems": 4, "items": {"type": "string", "maxLength": 60}},
+    "device": {"type": ["string", "null"], "maxLength": 40},
+    "firmware": {"type": ["string", "null"], "maxLength": 20},
+    "resolved": {"type": "boolean"},
+    "resolution_type": {"type": "string", "enum": ["fixed_on_call", "escalated", "callback", "unresolved", "info_only"]},
+    "resolution_steps": {"type": "array", "maxItems": 6, "items": {"type": "string", "maxLength": 160}},
+    "root_cause": {"type": ["string", "null"], "maxLength": 200},
+    "sentiment": {
+      "type": "object", "additionalProperties": false, "required": ["start", "end", "turning_point_seq"],
+      "properties": {
+        "start": {"type": "integer", "minimum": -2, "maximum": 2},
+        "end": {"type": "integer", "minimum": -2, "maximum": 2},
+        "turning_point_seq": {"type": ["integer", "null"]}
+      }
+    },
+    "qa": {
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["item", "pass", "evidence_seq"],
+        "properties": {
+          "item": {"type": "string", "enum": ["greeting", "identity_check", "empathy", "clear_steps", "recap", "closing"]},
+          "pass": {"type": "boolean"},
+          "evidence_seq": {"type": ["integer", "null"]}
+        }
+      }
+    },
+    "next_action": {"type": "string", "maxLength": 200},
+    "crm_note": {"type": "string", "maxLength": 320},
+    "followup_sms": {"type": ["string", "null"], "maxLength": 160},
+    "pii": {
+      "type": "array", "maxItems": 12,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["seq", "type", "text"],
+        "properties": {
+          "seq": {"type": "integer"},
+          "type": {"type": "string", "enum": ["name", "phone", "customer_no", "birth_date", "address", "email"]},
+          "text": {"type": "string", "maxLength": 80}
+        }
+      }
+    }
+  }
+}
