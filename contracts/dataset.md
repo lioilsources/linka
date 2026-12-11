@@ -1,7 +1,7 @@
 # Kontrakt: datová sada (callcenter-synth → linka seed)
 
 Verze kontraktu: 1 (zmrazeno pá 11. 12. 2026). Změna jen se souhlasem Directora a v obou repech naráz.
-Plán: `../Prompts/00-CALLCENTER_IMMERSE_PLAN.md` §5.3, §6.
+Plán Immerse (mimo repo) §5.3, §6.
 
 Všechny texty UTF-8, česky. JSON bez komentářů. Časy:
 - `date` = `YYYY-MM-DD`, den D = **2026-12-15** (úterý), historie 2026-11-15 … 2026-12-14.
@@ -131,7 +131,8 @@ beats:
     st_from: 50700
   …
 ```
-Kroky B0–B8 podle plánu §10. `realtime` krok má `call` a hodiny běží 1× od `st_from` do konce hovoru.
+Kroky B0–B8 podle plánu §10. Volitelný klíč `heroes` (kontrakt 1.1):
+`heroes: {H1: {call: c-00478, st_from: 50700, st_to: 50878}, …}` — mapa hero → hovor a jeho časy. `realtime` krok má `call` a hodiny běží 1× od `st_from` do konce hovoru.
 
 ## eval/hints.jsonl
 
