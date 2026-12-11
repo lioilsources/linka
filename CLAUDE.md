@@ -32,5 +32,5 @@ cd web && npm run check && npm run build && npm test
 ```
 
 ## Vývoj
-- Modely: ssh tunel na L40S (`ssh -N -L 8000:… tcloud`), porty v `INVENTORY.md`. GPU okno jen přes `qctl` (okno `linka-*`, profil B).
+- Modely: ssh tunel na L40S (`ssh -N -L 8000:… <sandbox-host>`; skutečné adresy jen v `.env`), porty v `INVENTORY.md`. GPU okno jen přes `qctl` (okno `linka-*`, profil B).
 - DB pro vývoj: Postgres v compose na L40S VM, tunel na 15432. Na M2 Docker neběží.
