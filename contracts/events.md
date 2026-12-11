@@ -1,6 +1,6 @@
 # Kontrakt: události (backend → web, živě i ze záznamu)
 
-Verze 1. Plán §5.1–5.2, §7.5, §8.4. Vzorky: `samples.jsonl` (validují je testy v Go i TS).
+Verze 1.1. Plán §5.1–5.2, §7.5, §8.4. Vzorky: `samples.jsonl` (validují je testy v Go i TS).
 
 ## Obálka
 
@@ -53,6 +53,8 @@ Pravidla:
 - `call.completed` pro hovory na pozadí: `source: "batch"`, bez předchozích událostí hovoru.
 - `cluster_id` je stabilní řetězec (`cl-A1`, `cl-internet_porucha-restart` …), `label` lidský.
 - `runbook.drafted` s vyšší `version` nahrazuje předchozí.
+- `incident.detected` se stejným `incident_id` se posílá znovu při změně počtu (nejvýš 1× za 30 s scénáře); klient nahradí kartu. `explanation` musí odpovídat novému `count`.
+- Backend posílá `story.beat` při **každé** změně kroku (i reset → B0); web se řídí jen jím, ne polem `beat` v obálce.
 - Klient ignoruje neznámé typy (dopředná kompatibilita).
 
 ## Kazeta (záznam)

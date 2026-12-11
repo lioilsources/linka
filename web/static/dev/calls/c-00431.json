@@ -1,0 +1,296 @@
+{
+ "id": "c-00431",
+ "hero": "H2",
+ "agent": {
+  "id": "a05",
+  "name": "Petr Novotný",
+  "short": "Petr N."
+ },
+ "customer": {
+  "name": "Marie Dvořáková",
+  "customer_no": "72451890",
+  "region": "jihomoravsky",
+  "device": "WX-300",
+  "firmware": "3.2.1",
+  "tariff": "jiskra-doma-250"
+ },
+ "t_start": 50970,
+ "duration_s": 70.5,
+ "source": "live",
+ "audio": {
+  "mp3": "/audio/c-00431.mp3",
+  "peaks": "/audio/c-00431.peaks.json"
+ },
+ "segments": [
+  {
+   "seq": 1,
+   "speaker": "agent",
+   "t0": 0.6,
+   "t1": 5.34,
+   "text": "Jiskra Mobil, dobrý den, Petr u telefonu. Co pro vás mohu udělat?"
+  },
+  {
+   "seq": 2,
+   "speaker": "customer",
+   "t0": 6.16,
+   "t1": 12.01,
+   "text": "Dobrý den, nejde nám internet a televize taky ne. Modem bliká oranžově a restart nepomohl."
+  },
+  {
+   "seq": 3,
+   "speaker": "agent",
+   "t0": 12.53,
+   "t1": 17.27,
+   "text": "To mě mrzí. Nejdřív vás ověřím. Řekněte mi prosím vaše zákaznické číslo."
+  },
+  {
+   "seq": 4,
+   "speaker": "customer",
+   "t0": 17.86,
+   "t1": 21.86,
+   "text": "72451890, Marie Dvořáková. Je to ten modem WX-300 od vás."
+  },
+  {
+   "seq": 5,
+   "speaker": "agent",
+   "t0": 25.08,
+   "t1": 32.78,
+   "text": "Děkuji. Vidím, že se vám v noci aktualizoval firmware. Ve Vzdálené správě přepínám Typ připojení zpět na VDSL a ukládám."
+  },
+  {
+   "seq": 6,
+   "speaker": "customer",
+   "t0": 33.45,
+   "t1": 36.34,
+   "text": "Aha, takže to není nic u mě?"
+  },
+  {
+   "seq": 7,
+   "speaker": "agent",
+   "t0": 37.05,
+   "t1": 43.27,
+   "text": "Ne, nastavení změnila aktualizace. Teď modem restartuji na dálku, za dvě minuty by měl svítit zeleně."
+  },
+  {
+   "seq": 8,
+   "speaker": "customer",
+   "t0": 43.77,
+   "t1": 44.87,
+   "text": "Dobře, počkám."
+  },
+  {
+   "seq": 9,
+   "speaker": "agent",
+   "t0": 49.58,
+   "t1": 51.73,
+   "text": "Svítí už kontrolka Internet zeleně?"
+  },
+  {
+   "seq": 10,
+   "speaker": "customer",
+   "t0": 52.56,
+   "t1": 56.19,
+   "text": "Svítí. A televize jede taky. Děkuju, to bylo rychlé."
+  },
+  {
+   "seq": 11,
+   "speaker": "agent",
+   "t0": 56.88,
+   "t1": 64.58,
+   "text": "Rádo se stalo. Shrnu to: změnili jsme typ připojení na VDSL a restartovali modem. Kdyby to znovu blikalo, zavolejte nám."
+  },
+  {
+   "seq": 12,
+   "speaker": "customer",
+   "t0": 65.42,
+   "t1": 67.2,
+   "text": "Dobře, děkuju. Na shledanou."
+  },
+  {
+   "seq": 13,
+   "speaker": "agent",
+   "t0": 67.97,
+   "t1": 69.75,
+   "text": "Na slyšenou, hezký den."
+  }
+ ],
+ "masked_segments": [
+  {
+   "seq": 1,
+   "speaker": "agent",
+   "t0": 0.6,
+   "t1": 5.34,
+   "text": "Jiskra Mobil, dobrý den, Petr u telefonu. Co pro vás mohu udělat?"
+  },
+  {
+   "seq": 2,
+   "speaker": "customer",
+   "t0": 6.16,
+   "t1": 12.01,
+   "text": "Dobrý den, nejde nám internet a televize taky ne. Modem bliká oranžově a restart nepomohl."
+  },
+  {
+   "seq": 3,
+   "speaker": "agent",
+   "t0": 12.53,
+   "t1": 17.27,
+   "text": "To mě mrzí. Nejdřív vás ověřím. Řekněte mi prosím vaše zákaznické číslo."
+  },
+  {
+   "seq": 4,
+   "speaker": "customer",
+   "t0": 17.86,
+   "t1": 21.86,
+   "text": "[ZÁK. ČÍSLO], [JMÉNO]. Je to ten modem WX-300 od vás."
+  },
+  {
+   "seq": 5,
+   "speaker": "agent",
+   "t0": 25.08,
+   "t1": 32.78,
+   "text": "Děkuji. Vidím, že se vám v noci aktualizoval firmware. Ve Vzdálené správě přepínám Typ připojení zpět na VDSL a ukládám."
+  },
+  {
+   "seq": 6,
+   "speaker": "customer",
+   "t0": 33.45,
+   "t1": 36.34,
+   "text": "Aha, takže to není nic u mě?"
+  },
+  {
+   "seq": 7,
+   "speaker": "agent",
+   "t0": 37.05,
+   "t1": 43.27,
+   "text": "Ne, nastavení změnila aktualizace. Teď modem restartuji na dálku, za dvě minuty by měl svítit zeleně."
+  },
+  {
+   "seq": 8,
+   "speaker": "customer",
+   "t0": 43.77,
+   "t1": 44.87,
+   "text": "Dobře, počkám."
+  },
+  {
+   "seq": 9,
+   "speaker": "agent",
+   "t0": 49.58,
+   "t1": 51.73,
+   "text": "Svítí už kontrolka Internet zeleně?"
+  },
+  {
+   "seq": 10,
+   "speaker": "customer",
+   "t0": 52.56,
+   "t1": 56.19,
+   "text": "Svítí. A televize jede taky. Děkuju, to bylo rychlé."
+  },
+  {
+   "seq": 11,
+   "speaker": "agent",
+   "t0": 56.88,
+   "t1": 64.58,
+   "text": "Rádo se stalo. Shrnu to: změnili jsme typ připojení na VDSL a restartovali modem. Kdyby to znovu blikalo, zavolejte nám."
+  },
+  {
+   "seq": 12,
+   "speaker": "customer",
+   "t0": 65.42,
+   "t1": 67.2,
+   "text": "Dobře, děkuju. Na shledanou."
+  },
+  {
+   "seq": 13,
+   "speaker": "agent",
+   "t0": 67.97,
+   "t1": 69.75,
+   "text": "Na slyšenou, hezký den."
+  }
+ ],
+ "analysis": {
+  "summary": "Zákaznici nešel internet ani televize, modem WX-300 blikal oranžově. Operátor ověřil totožnost, podle nápovědy přepnul typ připojení na VDSL a restartoval modem na dálku. Vyřešeno za minutu a půl.",
+  "topic": "internet_porucha",
+  "issue_signature": "WX-300 po aktualizaci firmwaru bez internetu a TV, oranžová kontrolka",
+  "symptoms": [
+   "nejde internet a televize",
+   "modem bliká oranžově",
+   "restart nepomohl"
+  ],
+  "products": [
+   "Jiskra Doma 250",
+   "Modem WX-300"
+  ],
+  "device": "WX-300",
+  "firmware": "3.2.1",
+  "resolved": true,
+  "resolution_type": "fixed_on_call",
+  "resolution_steps": [
+   "Ve Vzdálené správě otevřete modem zákazníka.",
+   "Přepněte Typ připojení z Automaticky na VDSL a uložte.",
+   "Restartujte modem na dálku.",
+   "Po dvou minutách ověřte zelenou kontrolku Internet."
+  ],
+  "root_cause": "Aktualizace firmwaru změnila Typ připojení.",
+  "sentiment": {
+   "start": -1,
+   "end": 1,
+   "turning_point_seq": 10
+  },
+  "qa": [
+   {
+    "item": "greeting",
+    "pass": true,
+    "evidence_seq": 1
+   },
+   {
+    "item": "identity_check",
+    "pass": true,
+    "evidence_seq": 3
+   },
+   {
+    "item": "empathy",
+    "pass": true,
+    "evidence_seq": 3
+   },
+   {
+    "item": "clear_steps",
+    "pass": true,
+    "evidence_seq": 7
+   },
+   {
+    "item": "recap",
+    "pass": true,
+    "evidence_seq": 11
+   },
+   {
+    "item": "closing",
+    "pass": true,
+    "evidence_seq": 13
+   }
+  ],
+  "next_action": "Žádná. Vyřešeno na lince.",
+  "crm_note": "WX-300, FW 3.2.1: postup podle nápovědy z hovoru c-00412, Typ připojení na VDSL, restart na dálku. Funguje.",
+  "followup_sms": "Dobrý den, internet je opět v provozu. Děkujeme za trpělivost. Jiskra Mobil",
+  "pii": [
+   {
+    "seq": 4,
+    "type": "customer_no",
+    "text": "72451890"
+   },
+   {
+    "seq": 4,
+    "type": "name",
+    "text": "Marie Dvořáková"
+   }
+  ]
+ },
+ "analysis_latency_ms": 2410,
+ "questions": [
+  "Odkud Petr věděl, co dělat?",
+  "Jak dlouho oprava trvala?",
+  "Ověřil Petr totožnost zákazníka?",
+  "Co zákaznice dostane po hovoru?"
+ ],
+ "cluster_id": "cl-A1",
+ "solution_id": "sol-c-00431"
+}

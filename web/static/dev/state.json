@@ -1,0 +1,626 @@
+{
+ "tenant": "jiskra",
+ "run": 7,
+ "mode": "replay",
+ "brand": "Jiskra Mobil",
+ "day": "2026-12-15",
+ "beats": [
+  {
+   "index": 0,
+   "id": "B0",
+   "title": "Klid",
+   "kind": "fast",
+   "st_from": 48600,
+   "st_to": 50400,
+   "wall_s": 30,
+   "call": null,
+   "note": "Zeptej se zákaznického chatbota: Nejde mi internet, modem bliká oranžově."
+  },
+  {
+   "index": 1,
+   "id": "B1",
+   "title": "Hovor H1",
+   "kind": "realtime",
+   "st_from": 50700,
+   "st_to": null,
+   "wall_s": null,
+   "call": "c-00412",
+   "note": "Tohle je první člověk, který to dnes vyřešil."
+  },
+  {
+   "index": 2,
+   "id": "B2",
+   "title": "Zeptej se",
+   "kind": "static",
+   "st_from": null,
+   "st_to": null,
+   "wall_s": null,
+   "call": null,
+   "note": "Nech publikum položit 2–3 otázky."
+  },
+  {
+   "index": 3,
+   "id": "B3",
+   "title": "Zhodnocení",
+   "kind": "static",
+   "st_from": null,
+   "st_to": null,
+   "wall_s": null,
+   "call": null,
+   "note": "Vyřešila to, ale totožnost ověřila pozdě."
+  },
+  {
+   "index": 4,
+   "id": "B4",
+   "title": "Co se stalo potom",
+   "kind": "static",
+   "st_from": null,
+   "st_to": null,
+   "wall_s": null,
+   "call": null,
+   "note": "Ukaž obě odpovědi vedle sebe."
+  },
+  {
+   "index": 5,
+   "id": "B5",
+   "title": "Hovor H2",
+   "kind": "realtime",
+   "st_from": 50970,
+   "st_to": null,
+   "wall_s": null,
+   "call": "c-00431",
+   "note": "Petr tu poruchu nikdy neviděl."
+  },
+  {
+   "index": 6,
+   "id": "B6",
+   "title": "Vlna",
+   "kind": "fast",
+   "st_from": 51051,
+   "st_to": 52800,
+   "wall_s": 30,
+   "call": null,
+   "note": "Nech někoho z publika runbook schválit."
+  },
+  {
+   "index": 7,
+   "id": "B7",
+   "title": "Po runbooku",
+   "kind": "fast",
+   "st_from": 52800,
+   "st_to": 55800,
+   "wall_s": 30,
+   "call": null,
+   "note": "Zopakuj otázku z B0."
+  },
+  {
+   "index": 8,
+   "id": "B8",
+   "title": "Velký obraz",
+   "kind": "static",
+   "st_from": null,
+   "st_to": null,
+   "wall_s": null,
+   "call": null,
+   "note": "Dejte nám anonymizované nahrávky a za dva týdny to uvidíte na svých datech."
+  }
+ ],
+ "taxonomy": {
+  "topics": [
+   {
+    "id": "vyuctovani",
+    "label": "Vyúčtování a platby",
+    "share": 0.18,
+    "aht_median_s": 300
+   },
+   {
+    "id": "tarif",
+    "label": "Tarif a změny služeb",
+    "share": 0.12,
+    "aht_median_s": 330
+   },
+   {
+    "id": "roaming",
+    "label": "Roaming",
+    "share": 0.06,
+    "aht_median_s": 280
+   },
+   {
+    "id": "sim_esim",
+    "label": "SIM a eSIM",
+    "share": 0.07,
+    "aht_median_s": 260
+   },
+   {
+    "id": "prenos_cisla",
+    "label": "Přenos čísla",
+    "share": 0.04,
+    "aht_median_s": 360
+   },
+   {
+    "id": "internet_porucha",
+    "label": "Domácí internet – porucha",
+    "share": 0.11,
+    "aht_median_s": 380
+   },
+   {
+    "id": "sit_pokryti",
+    "label": "Mobilní síť a pokrytí",
+    "share": 0.08,
+    "aht_median_s": 340
+   },
+   {
+    "id": "tv",
+    "label": "Televize",
+    "share": 0.06,
+    "aht_median_s": 320
+   },
+   {
+    "id": "zarizeni_reklamace",
+    "label": "Zařízení a reklamace",
+    "share": 0.08,
+    "aht_median_s": 400
+   },
+   {
+    "id": "smlouva_vypoved",
+    "label": "Smlouva a výpověď",
+    "share": 0.06,
+    "aht_median_s": 420
+   },
+   {
+    "id": "upominky_blokace",
+    "label": "Upomínky a blokace",
+    "share": 0.08,
+    "aht_median_s": 240
+   },
+   {
+    "id": "ostatni",
+    "label": "Ostatní",
+    "share": 0.06,
+    "aht_median_s": 220
+   }
+  ],
+  "qa_items": [
+   {
+    "id": "greeting",
+    "label": "Pozdrav a představení"
+   },
+   {
+    "id": "identity_check",
+    "label": "Ověření totožnosti před detaily"
+   },
+   {
+    "id": "empathy",
+    "label": "Empatie"
+   },
+   {
+    "id": "clear_steps",
+    "label": "Srozumitelné kroky"
+   },
+   {
+    "id": "recap",
+    "label": "Shrnutí řešení"
+   },
+   {
+    "id": "closing",
+    "label": "Rozloučení"
+   }
+  ],
+  "regions": [
+   {
+    "id": "praha",
+    "label": "Hlavní město Praha",
+    "weight": 0.127
+   },
+   {
+    "id": "stredocesky",
+    "label": "Středočeský kraj",
+    "weight": 0.13
+   },
+   {
+    "id": "jihocesky",
+    "label": "Jihočeský kraj",
+    "weight": 0.06
+   },
+   {
+    "id": "plzensky",
+    "label": "Plzeňský kraj",
+    "weight": 0.055
+   },
+   {
+    "id": "karlovarsky",
+    "label": "Karlovarský kraj",
+    "weight": 0.027
+   },
+   {
+    "id": "ustecky",
+    "label": "Ústecký kraj",
+    "weight": 0.075
+   },
+   {
+    "id": "liberecky",
+    "label": "Liberecký kraj",
+    "weight": 0.042
+   },
+   {
+    "id": "kralovehradecky",
+    "label": "Královéhradecký kraj",
+    "weight": 0.051
+   },
+   {
+    "id": "pardubicky",
+    "label": "Pardubický kraj",
+    "weight": 0.049
+   },
+   {
+    "id": "vysocina",
+    "label": "Kraj Vysočina",
+    "weight": 0.048
+   },
+   {
+    "id": "jihomoravsky",
+    "label": "Jihomoravský kraj",
+    "weight": 0.113
+   },
+   {
+    "id": "olomoucky",
+    "label": "Olomoucký kraj",
+    "weight": 0.059
+   },
+   {
+    "id": "zlinsky",
+    "label": "Zlínský kraj",
+    "weight": 0.055
+   },
+   {
+    "id": "moravskoslezsky",
+    "label": "Moravskoslezský kraj",
+    "weight": 0.109
+   }
+  ],
+  "devices": [
+   {
+    "id": "WX-300",
+    "label": "Modem WX-300",
+    "kind": "modem"
+   },
+   {
+    "id": "WX-200",
+    "label": "Modem WX-200",
+    "kind": "modem"
+   },
+   {
+    "id": "JB-2",
+    "label": "Set-top box JB-2",
+    "kind": "tv"
+   },
+   {
+    "id": "Fon-A5",
+    "label": "Telefon Jiskra Fon A5",
+    "kind": "phone"
+   },
+   {
+    "id": "Fon-X1",
+    "label": "Telefon Jiskra Fon X1",
+    "kind": "phone"
+   },
+   {
+    "id": "MiFi-4",
+    "label": "Mobilní router MiFi 4",
+    "kind": "router"
+   }
+  ],
+  "tariffs": [
+   {
+    "id": "jiskra-neon",
+    "label": "Neon"
+   },
+   {
+    "id": "jiskra-plamen",
+    "label": "Plamen"
+   },
+   {
+    "id": "jiskra-zar",
+    "label": "Žár"
+   },
+   {
+    "id": "jiskra-doma-100",
+    "label": "Jiskra Doma 100"
+   },
+   {
+    "id": "jiskra-doma-250",
+    "label": "Jiskra Doma 250"
+   }
+  ],
+  "incidents": [
+   {
+    "key": "A",
+    "topic": "internet_porucha",
+    "label": "WX-300 po firmwaru 3.2.1"
+   },
+   {
+    "key": "B",
+    "topic": "vyuctovani",
+    "label": "Dvojí stržení inkasa"
+   }
+  ]
+ },
+ "agents": [
+  {
+   "id": "a01",
+   "name": "Jana Kolářová",
+   "short": "Jana K.",
+   "team": "Domácnosti"
+  },
+  {
+   "id": "a02",
+   "name": "Martin Beneš",
+   "short": "Martin B.",
+   "team": "Domácnosti"
+  },
+  {
+   "id": "a03",
+   "name": "Lucie Horáková",
+   "short": "Lucie H.",
+   "team": "Mobil"
+  },
+  {
+   "id": "a04",
+   "name": "Ondřej Kříž",
+   "short": "Ondřej K.",
+   "team": "Mobil"
+  },
+  {
+   "id": "a05",
+   "name": "Petr Novotný",
+   "short": "Petr N.",
+   "team": "Domácnosti"
+  },
+  {
+   "id": "a06",
+   "name": "Klára Šimková",
+   "short": "Klára Š.",
+   "team": "Vyúčtování"
+  },
+  {
+   "id": "a07",
+   "name": "David Málek",
+   "short": "David M.",
+   "team": "Vyúčtování"
+  },
+  {
+   "id": "a08",
+   "name": "Eva Pokorná",
+   "short": "Eva P.",
+   "team": "Mobil"
+  },
+  {
+   "id": "a09",
+   "name": "Jakub Doležal",
+   "short": "Jakub D.",
+   "team": "Domácnosti"
+  },
+  {
+   "id": "a10",
+   "name": "Tereza Marková",
+   "short": "Tereza M.",
+   "team": "Vyúčtování"
+  },
+  {
+   "id": "a11",
+   "name": "Filip Urban",
+   "short": "Filip U.",
+   "team": "Mobil"
+  },
+  {
+   "id": "a12",
+   "name": "Hana Veselá",
+   "short": "Hana V.",
+   "team": "Domácnosti"
+  }
+ ],
+ "baseline": {
+  "bucket_s": 300,
+  "buckets": [
+   {
+    "st": 48600,
+    "p10": 7.9,
+    "p50": 11,
+    "p90": 14.5
+   },
+   {
+    "st": 48900,
+    "p10": 8,
+    "p50": 11.1,
+    "p90": 14.6
+   },
+   {
+    "st": 49200,
+    "p10": 8,
+    "p50": 11.1,
+    "p90": 14.7
+   },
+   {
+    "st": 49500,
+    "p10": 8.1,
+    "p50": 11.2,
+    "p90": 14.8
+   },
+   {
+    "st": 49800,
+    "p10": 8.1,
+    "p50": 11.3,
+    "p90": 14.9
+   },
+   {
+    "st": 50100,
+    "p10": 8.2,
+    "p50": 11.3,
+    "p90": 14.9
+   },
+   {
+    "st": 50400,
+    "p10": 8.2,
+    "p50": 11.4,
+    "p90": 15
+   },
+   {
+    "st": 50700,
+    "p10": 8.2,
+    "p50": 11.4,
+    "p90": 15.1
+   },
+   {
+    "st": 51000,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.1
+   },
+   {
+    "st": 51300,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 51600,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 51900,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 52200,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 52500,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 52800,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 53100,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 53400,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.2
+   },
+   {
+    "st": 53700,
+    "p10": 8.3,
+    "p50": 11.5,
+    "p90": 15.1
+   },
+   {
+    "st": 54000,
+    "p10": 8.2,
+    "p50": 11.4,
+    "p90": 15.1
+   },
+   {
+    "st": 54300,
+    "p10": 8.2,
+    "p50": 11.4,
+    "p90": 15
+   },
+   {
+    "st": 54600,
+    "p10": 8.2,
+    "p50": 11.3,
+    "p90": 15
+   },
+   {
+    "st": 54900,
+    "p10": 8.1,
+    "p50": 11.3,
+    "p90": 14.9
+   },
+   {
+    "st": 55200,
+    "p10": 8.1,
+    "p50": 11.2,
+    "p90": 14.8
+   },
+   {
+    "st": 55500,
+    "p10": 8,
+    "p50": 11.1,
+    "p90": 14.7
+   }
+  ],
+  "topic_share": {
+   "vyuctovani": 0.18,
+   "tarif": 0.12,
+   "roaming": 0.06,
+   "sim_esim": 0.07,
+   "prenos_cisla": 0.04,
+   "internet_porucha": 0.11,
+   "sit_pokryti": 0.08,
+   "tv": 0.06,
+   "zarizeni_reklamace": 0.08,
+   "smlouva_vypoved": 0.06,
+   "upominky_blokace": 0.08,
+   "ostatni": 0.06
+  },
+  "aht_s": {
+   "vyuctovani": 300,
+   "tarif": 330,
+   "roaming": 280,
+   "sim_esim": 260,
+   "prenos_cisla": 360,
+   "internet_porucha": 380,
+   "sit_pokryti": 340,
+   "tv": 320,
+   "zarizeni_reklamace": 400,
+   "smlouva_vypoved": 420,
+   "upominky_blokace": 240,
+   "ostatni": 220
+  },
+  "incident_aht_model_s": {
+   "pre_fix": 420,
+   "post_hint": 120,
+   "post_runbook": 90
+  }
+ },
+ "measured": {
+  "bench": {
+   "calls_per_hour": 412,
+   "audio_s_per_gpu_s": 38.5,
+   "tokens_per_s": 2140,
+   "index_p50_ms": 4100,
+   "index_p95_ms": 5200,
+   "note": "vývojová hodnota, ne měření"
+  },
+  "hints_eval": null,
+  "seed_eval": null
+ },
+ "config": {
+  "gpu_price_czk_per_hour": 55,
+  "tau_show": 0.62,
+  "join_url": null,
+  "live_questions": false
+ },
+ "attribution": [
+  "Vývojová data: ručně psaná kazeta, zvuk je syntetický šum, ne řeč."
+ ],
+ "current_beat": 0
+}

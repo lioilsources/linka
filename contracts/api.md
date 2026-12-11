@@ -1,6 +1,6 @@
 # Kontrakt: HTTP API (backend ↔ web)
 
-Verze 1. Plán §5.5, §7.5. Port 8700. JSON, UTF-8. Chyby: `{"error": "…"}` se stavovým kódem.
+Verze 1.1. Plán §5.5, §7.5. Port 8700. JSON, UTF-8. Chyby: `{"error": "…"}` se stavovým kódem.
 V režimu ZÁZNAM čte web tytéž tvary ze statických souborů balíčku (sloupec „Balíček").
 
 | Metoda a cesta | Balíček | Tělo / odpověď |
@@ -19,6 +19,7 @@ V režimu ZÁZNAM čte web tytéž tvary ze statických souborů balíčku (slou
 | `POST /api/director/replay` | jen živě | „Přepnout na záznam": broadcast `story.beat` s `mode:"replay"` |
 | `POST /api/join/ask` | jen živě | `{room, session, text}` → `{qid}` |
 | `GET /audio/{id}.mp3`, `/audio/{id}.peaks.json` | `audio/…` | Range podporován |
+| `GET /replay/…` | — | balíček aktuální kazety (`cassette.jsonl`, `state.json`, `calls/`, `qa_cache.json`, `audio/`) pro „Přepnout na záznam" |
 | `GET /healthz` | — | `{llm, asr, embed, db, gpu: "ok\|down", detail:{…}}` |
 
 ## State
@@ -74,3 +75,9 @@ vyčištěný text v `done.answer`; web po `done` nahradí průběžný text tí
 ```
 Klíč: `call:<id>:<otázka>`, `all:-:<otázka>`, `bot:<internal|customer>:<before|after>:<otázka>`.
 `before` = před koncem H1 (interní) / před schválením runbooku (zákaznický), `after` = po.
+
+## Doplňky 1.1
+
+- **`measured.bench`** = obsah `report/bench.json`: `{"calls_per_hour", "audio_s_per_gpu_s", "gen_tokens_per_s", "index_p50_ms", "index_p95_ms", "hint_first_p50_ms", "concurrency", "measured_at"}`.
+- **Publikum:** `POST /api/calls/{id}/ask` přijme místo `X-Director-Key` i hlavičku `X-Room: <token místnosti>`; pak platí limity `/join` (300 znaků, 1 za 5 s, 20 na relaci, 8 souběžně) a jen `scope: call`.
+- Build webu do binárky a balíčku **bez** `dev/` (vývojová data).

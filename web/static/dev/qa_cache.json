@@ -1,0 +1,1573 @@
+{
+ "call:c-00412:Jaký modem zákazník má?": {
+  "tokens": [
+   {
+    "t_ms": 314,
+    "text": "Zákazník "
+   },
+   {
+    "t_ms": 363,
+    "text": "má "
+   },
+   {
+    "t_ms": 420,
+    "text": "modem "
+   },
+   {
+    "t_ms": 456,
+    "text": "WX-300 "
+   },
+   {
+    "t_ms": 499,
+    "text": "[s4]. "
+   },
+   {
+    "t_ms": 547,
+    "text": "V "
+   },
+   {
+    "t_ms": 586,
+    "text": "noci "
+   },
+   {
+    "t_ms": 631,
+    "text": "se "
+   },
+   {
+    "t_ms": 663,
+    "text": "na "
+   },
+   {
+    "t_ms": 694,
+    "text": "něm "
+   },
+   {
+    "t_ms": 725,
+    "text": "sám "
+   },
+   {
+    "t_ms": 774,
+    "text": "nainstaloval "
+   },
+   {
+    "t_ms": 814,
+    "text": "firmware "
+   },
+   {
+    "t_ms": 856,
+    "text": "3.2.1 "
+   },
+   {
+    "t_ms": 884,
+    "text": "[s15]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s4",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 4,
+     "t0": 18.86
+    },
+    {
+     "ref": "s15",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 15,
+     "t0": 82
+    }
+   ]
+  },
+  "done": {
+   "answer": "Zákazník má modem WX-300 [s4]. V noci se na něm sám nainstaloval firmware 3.2.1 [s15].",
+   "ms": 904,
+   "ttft_ms": 285,
+   "tokens_out": 24
+  }
+ },
+ "call:c-00412:Co nakonec problém vyřešilo?": {
+  "tokens": [
+   {
+    "t_ms": 283,
+    "text": "Restart "
+   },
+   {
+    "t_ms": 322,
+    "text": "modemu "
+   },
+   {
+    "t_ms": 356,
+    "text": "nepomohl "
+   },
+   {
+    "t_ms": 385,
+    "text": "[s12]. "
+   },
+   {
+    "t_ms": 442,
+    "text": "Jana "
+   },
+   {
+    "t_ms": 496,
+    "text": "ve "
+   },
+   {
+    "t_ms": 542,
+    "text": "Vzdálené "
+   },
+   {
+    "t_ms": 595,
+    "text": "správě "
+   },
+   {
+    "t_ms": 626,
+    "text": "přepnula "
+   },
+   {
+    "t_ms": 654,
+    "text": "Typ "
+   },
+   {
+    "t_ms": 691,
+    "text": "připojení "
+   },
+   {
+    "t_ms": 721,
+    "text": "z "
+   },
+   {
+    "t_ms": 776,
+    "text": "Automaticky "
+   },
+   {
+    "t_ms": 829,
+    "text": "zpět "
+   },
+   {
+    "t_ms": 871,
+    "text": "na "
+   },
+   {
+    "t_ms": 908,
+    "text": "VDSL "
+   },
+   {
+    "t_ms": 962,
+    "text": "[s17] "
+   },
+   {
+    "t_ms": 1019,
+    "text": "a "
+   },
+   {
+    "t_ms": 1062,
+    "text": "modem "
+   },
+   {
+    "t_ms": 1092,
+    "text": "restartovala "
+   },
+   {
+    "t_ms": 1125,
+    "text": "na "
+   },
+   {
+    "t_ms": 1168,
+    "text": "dálku "
+   },
+   {
+    "t_ms": 1216,
+    "text": "[s19]. "
+   },
+   {
+    "t_ms": 1265,
+    "text": "Pak "
+   },
+   {
+    "t_ms": 1293,
+    "text": "kontrolka "
+   },
+   {
+    "t_ms": 1348,
+    "text": "svítila "
+   },
+   {
+    "t_ms": 1380,
+    "text": "zeleně "
+   },
+   {
+    "t_ms": 1417,
+    "text": "[s22]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s12",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 12,
+     "t0": 66.7
+    },
+    {
+     "ref": "s17",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 17,
+     "t0": 91.88
+    },
+    {
+     "ref": "s19",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 19,
+     "t0": 102.27
+    },
+    {
+     "ref": "s22",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 22,
+     "t0": 122.31
+    }
+   ]
+  },
+  "done": {
+   "answer": "Restart modemu nepomohl [s12]. Jana ve Vzdálené správě přepnula Typ připojení z Automaticky zpět na VDSL [s17] a modem restartovala na dálku [s19]. Pak kontrolka svítila zeleně [s22].",
+   "ms": 1437,
+   "ttft_ms": 241,
+   "tokens_out": 45
+  }
+ },
+ "call:c-00412:Kdy operátorka ověřila totožnost?": {
+  "tokens": [
+   {
+    "t_ms": 284,
+    "text": "Až "
+   },
+   {
+    "t_ms": 328,
+    "text": "ve "
+   },
+   {
+    "t_ms": 361,
+    "text": "třetině "
+   },
+   {
+    "t_ms": 393,
+    "text": "hovoru "
+   },
+   {
+    "t_ms": 443,
+    "text": "[s9], "
+   },
+   {
+    "t_ms": 476,
+    "text": "a "
+   },
+   {
+    "t_ms": 524,
+    "text": "to "
+   },
+   {
+    "t_ms": 581,
+    "text": "poté, "
+   },
+   {
+    "t_ms": 610,
+    "text": "co "
+   },
+   {
+    "t_ms": 645,
+    "text": "zákazníkovi "
+   },
+   {
+    "t_ms": 675,
+    "text": "sdělila "
+   },
+   {
+    "t_ms": 709,
+    "text": "jeho "
+   },
+   {
+    "t_ms": 762,
+    "text": "tarif. "
+   },
+   {
+    "t_ms": 816,
+    "text": "Zákaznické "
+   },
+   {
+    "t_ms": 864,
+    "text": "číslo "
+   },
+   {
+    "t_ms": 919,
+    "text": "zaznělo "
+   },
+   {
+    "t_ms": 975,
+    "text": "v "
+   },
+   {
+    "t_ms": 1016,
+    "text": "další "
+   },
+   {
+    "t_ms": 1071,
+    "text": "replice "
+   },
+   {
+    "t_ms": 1129,
+    "text": "[s10]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s9",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 9,
+     "t0": 52.76
+    },
+    {
+     "ref": "s10",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 10,
+     "t0": 59.65
+    }
+   ]
+  },
+  "done": {
+   "answer": "Až ve třetině hovoru [s9], a to poté, co zákazníkovi sdělila jeho tarif. Zákaznické číslo zaznělo v další replice [s10].",
+   "ms": 1149,
+   "ttft_ms": 251,
+   "tokens_out": 32
+  }
+ },
+ "call:c-00412:Jak se měnila nálada zákazníka?": {
+  "tokens": [
+   {
+    "t_ms": 324,
+    "text": "Na "
+   },
+   {
+    "t_ms": 366,
+    "text": "začátku "
+   },
+   {
+    "t_ms": 400,
+    "text": "byl "
+   },
+   {
+    "t_ms": 431,
+    "text": "zákazník "
+   },
+   {
+    "t_ms": 478,
+    "text": "podrážděný, "
+   },
+   {
+    "t_ms": 526,
+    "text": "pracuje "
+   },
+   {
+    "t_ms": 577,
+    "text": "z "
+   },
+   {
+    "t_ms": 634,
+    "text": "domu "
+   },
+   {
+    "t_ms": 667,
+    "text": "[s6]. "
+   },
+   {
+    "t_ms": 707,
+    "text": "Po "
+   },
+   {
+    "t_ms": 742,
+    "text": "opravě "
+   },
+   {
+    "t_ms": 773,
+    "text": "se "
+   },
+   {
+    "t_ms": 820,
+    "text": "uklidnil "
+   },
+   {
+    "t_ms": 876,
+    "text": "[s22] "
+   },
+   {
+    "t_ms": 912,
+    "text": "a "
+   },
+   {
+    "t_ms": 957,
+    "text": "poděkoval "
+   },
+   {
+    "t_ms": 985,
+    "text": "[s23]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s6",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 6,
+     "t0": 27.4
+    },
+    {
+     "ref": "s22",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 22,
+     "t0": 122.31
+    },
+    {
+     "ref": "s23",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 23,
+     "t0": 126.33
+    }
+   ]
+  },
+  "done": {
+   "answer": "Na začátku byl zákazník podrážděný, pracuje z domu [s6]. Po opravě se uklidnil [s22] a poděkoval [s23].",
+   "ms": 1005,
+   "ttft_ms": 291,
+   "tokens_out": 27
+  }
+ },
+ "call:c-00431:Odkud Petr věděl, co dělat?": {
+  "tokens": [
+   {
+    "t_ms": 257,
+    "text": "Po "
+   },
+   {
+    "t_ms": 285,
+    "text": "druhé "
+   },
+   {
+    "t_ms": 336,
+    "text": "replice "
+   },
+   {
+    "t_ms": 387,
+    "text": "zákaznice "
+   },
+   {
+    "t_ms": 423,
+    "text": "dostal "
+   },
+   {
+    "t_ms": 476,
+    "text": "nápovědu "
+   },
+   {
+    "t_ms": 513,
+    "text": "z "
+   },
+   {
+    "t_ms": 556,
+    "text": "hovoru, "
+   },
+   {
+    "t_ms": 614,
+    "text": "který "
+   },
+   {
+    "t_ms": 651,
+    "text": "o "
+   },
+   {
+    "t_ms": 709,
+    "text": "dvě "
+   },
+   {
+    "t_ms": 750,
+    "text": "minuty "
+   },
+   {
+    "t_ms": 802,
+    "text": "dřív "
+   },
+   {
+    "t_ms": 846,
+    "text": "vyřešila "
+   },
+   {
+    "t_ms": 889,
+    "text": "Jana "
+   },
+   {
+    "t_ms": 940,
+    "text": "K. "
+   },
+   {
+    "t_ms": 979,
+    "text": "Podle "
+   },
+   {
+    "t_ms": 1037,
+    "text": "ní "
+   },
+   {
+    "t_ms": 1085,
+    "text": "přepnul "
+   },
+   {
+    "t_ms": 1124,
+    "text": "Typ "
+   },
+   {
+    "t_ms": 1169,
+    "text": "připojení "
+   },
+   {
+    "t_ms": 1215,
+    "text": "na "
+   },
+   {
+    "t_ms": 1263,
+    "text": "VDSL "
+   },
+   {
+    "t_ms": 1296,
+    "text": "[s5] "
+   },
+   {
+    "t_ms": 1341,
+    "text": "a "
+   },
+   {
+    "t_ms": 1393,
+    "text": "restartoval "
+   },
+   {
+    "t_ms": 1434,
+    "text": "modem "
+   },
+   {
+    "t_ms": 1487,
+    "text": "[s7]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s5",
+     "kind": "segment",
+     "call": "c-00431",
+     "seq": 5,
+     "t0": 25.08
+    },
+    {
+     "ref": "s7",
+     "kind": "segment",
+     "call": "c-00431",
+     "seq": 7,
+     "t0": 37.05
+    }
+   ]
+  },
+  "done": {
+   "answer": "Po druhé replice zákaznice dostal nápovědu z hovoru, který o dvě minuty dřív vyřešila Jana K. Podle ní přepnul Typ připojení na VDSL [s5] a restartoval modem [s7].",
+   "ms": 1507,
+   "ttft_ms": 209,
+   "tokens_out": 45
+  }
+ },
+ "call:c-00431:Jak dlouho oprava trvala?": {
+  "tokens": [
+   {
+    "t_ms": 310,
+    "text": "Celý "
+   },
+   {
+    "t_ms": 352,
+    "text": "hovor "
+   },
+   {
+    "t_ms": 393,
+    "text": "trval "
+   },
+   {
+    "t_ms": 425,
+    "text": "71 "
+   },
+   {
+    "t_ms": 467,
+    "text": "vteřin. "
+   },
+   {
+    "t_ms": 522,
+    "text": "Oprava "
+   },
+   {
+    "t_ms": 551,
+    "text": "od "
+   },
+   {
+    "t_ms": 583,
+    "text": "přepnutí "
+   },
+   {
+    "t_ms": 640,
+    "text": "typu "
+   },
+   {
+    "t_ms": 688,
+    "text": "připojení "
+   },
+   {
+    "t_ms": 743,
+    "text": "[s5] "
+   },
+   {
+    "t_ms": 791,
+    "text": "po "
+   },
+   {
+    "t_ms": 835,
+    "text": "zelenou "
+   },
+   {
+    "t_ms": 883,
+    "text": "kontrolku "
+   },
+   {
+    "t_ms": 938,
+    "text": "[s10] "
+   },
+   {
+    "t_ms": 974,
+    "text": "proběhla "
+   },
+   {
+    "t_ms": 1003,
+    "text": "v "
+   },
+   {
+    "t_ms": 1044,
+    "text": "jeho "
+   },
+   {
+    "t_ms": 1100,
+    "text": "druhé "
+   },
+   {
+    "t_ms": 1146,
+    "text": "polovině."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s5",
+     "kind": "segment",
+     "call": "c-00431",
+     "seq": 5,
+     "t0": 25.08
+    },
+    {
+     "ref": "s10",
+     "kind": "segment",
+     "call": "c-00431",
+     "seq": 10,
+     "t0": 52.56
+    }
+   ]
+  },
+  "done": {
+   "answer": "Celý hovor trval 71 vteřin. Oprava od přepnutí typu připojení [s5] po zelenou kontrolku [s10] proběhla v jeho druhé polovině.",
+   "ms": 1166,
+   "ttft_ms": 265,
+   "tokens_out": 32
+  }
+ },
+ "call:c-00431:Ověřil Petr totožnost zákazníka?": {
+  "tokens": [
+   {
+    "t_ms": 257,
+    "text": "Ano, "
+   },
+   {
+    "t_ms": 308,
+    "text": "hned "
+   },
+   {
+    "t_ms": 362,
+    "text": "na "
+   },
+   {
+    "t_ms": 397,
+    "text": "začátku, "
+   },
+   {
+    "t_ms": 447,
+    "text": "ještě "
+   },
+   {
+    "t_ms": 483,
+    "text": "než "
+   },
+   {
+    "t_ms": 525,
+    "text": "probírali "
+   },
+   {
+    "t_ms": 553,
+    "text": "detaily "
+   },
+   {
+    "t_ms": 585,
+    "text": "služby "
+   },
+   {
+    "t_ms": 628,
+    "text": "[s3]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s3",
+     "kind": "segment",
+     "call": "c-00431",
+     "seq": 3,
+     "t0": 12.53
+    }
+   ]
+  },
+  "done": {
+   "answer": "Ano, hned na začátku, ještě než probírali detaily služby [s3].",
+   "ms": 648,
+   "ttft_ms": 224,
+   "tokens_out": 16
+  }
+ },
+ "call:c-00431:Co zákaznice dostane po hovoru?": {
+  "tokens": [
+   {
+    "t_ms": 263,
+    "text": "V "
+   },
+   {
+    "t_ms": 308,
+    "text": "hovoru "
+   },
+   {
+    "t_ms": 359,
+    "text": "zaznělo "
+   },
+   {
+    "t_ms": 412,
+    "text": "jen "
+   },
+   {
+    "t_ms": 441,
+    "text": "shrnutí "
+   },
+   {
+    "t_ms": 473,
+    "text": "a "
+   },
+   {
+    "t_ms": 518,
+    "text": "doporučení "
+   },
+   {
+    "t_ms": 571,
+    "text": "zavolat "
+   },
+   {
+    "t_ms": 609,
+    "text": "znovu, "
+   },
+   {
+    "t_ms": 656,
+    "text": "kdyby "
+   },
+   {
+    "t_ms": 703,
+    "text": "modem "
+   },
+   {
+    "t_ms": 751,
+    "text": "blikal "
+   },
+   {
+    "t_ms": 783,
+    "text": "[s11]. "
+   },
+   {
+    "t_ms": 824,
+    "text": "SMS "
+   },
+   {
+    "t_ms": 871,
+    "text": "se "
+   },
+   {
+    "t_ms": 910,
+    "text": "v "
+   },
+   {
+    "t_ms": 940,
+    "text": "hovoru "
+   },
+   {
+    "t_ms": 986,
+    "text": "nezmínila."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "s11",
+     "kind": "segment",
+     "call": "c-00431",
+     "seq": 11,
+     "t0": 56.88
+    }
+   ]
+  },
+  "done": {
+   "answer": "V hovoru zaznělo jen shrnutí a doporučení zavolat znovu, kdyby modem blikal [s11]. SMS se v hovoru nezmínila.",
+   "ms": 1006,
+   "ttft_ms": 222,
+   "tokens_out": 29
+  }
+ },
+ "all:-:Kolik hovorů dnes řešilo modem WX-300?": {
+  "tokens": [
+   {
+    "t_ms": 241,
+    "text": "Dnes "
+   },
+   {
+    "t_ms": 281,
+    "text": "odpoledne "
+   },
+   {
+    "t_ms": 327,
+    "text": "řeší "
+   },
+   {
+    "t_ms": 370,
+    "text": "modem "
+   },
+   {
+    "t_ms": 423,
+    "text": "WX-300 "
+   },
+   {
+    "t_ms": 455,
+    "text": "s "
+   },
+   {
+    "t_ms": 507,
+    "text": "firmwarem "
+   },
+   {
+    "t_ms": 559,
+    "text": "3.2.1 "
+   },
+   {
+    "t_ms": 603,
+    "text": "nový "
+   },
+   {
+    "t_ms": 656,
+    "text": "shluk "
+   },
+   {
+    "t_ms": 710,
+    "text": "hovorů. "
+   },
+   {
+    "t_ms": 748,
+    "text": "První "
+   },
+   {
+    "t_ms": 791,
+    "text": "úspěšné "
+   },
+   {
+    "t_ms": 845,
+    "text": "řešení "
+   },
+   {
+    "t_ms": 873,
+    "text": "je "
+   },
+   {
+    "t_ms": 924,
+    "text": "z "
+   },
+   {
+    "t_ms": 959,
+    "text": "hovoru "
+   },
+   {
+    "t_ms": 1016,
+    "text": "[H-c-00412], "
+   },
+   {
+    "t_ms": 1057,
+    "text": "druhý "
+   },
+   {
+    "t_ms": 1112,
+    "text": "hovor "
+   },
+   {
+    "t_ms": 1159,
+    "text": "ho "
+   },
+   {
+    "t_ms": 1188,
+    "text": "převzal "
+   },
+   {
+    "t_ms": 1227,
+    "text": "z "
+   },
+   {
+    "t_ms": 1269,
+    "text": "nápovědy "
+   },
+   {
+    "t_ms": 1300,
+    "text": "[H-c-00431]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "H-c-00412",
+     "kind": "call",
+     "call": "c-00412",
+     "title": "WX-300 po aktualizaci firmwaru bez internetu a TV",
+     "verified": false
+    },
+    {
+     "ref": "H-c-00431",
+     "kind": "call",
+     "call": "c-00431",
+     "title": "WX-300 po aktualizaci firmwaru bez internetu a TV",
+     "verified": false
+    }
+   ]
+  },
+  "done": {
+   "answer": "Dnes odpoledne řeší modem WX-300 s firmwarem 3.2.1 nový shluk hovorů. První úspěšné řešení je z hovoru [H-c-00412], druhý hovor ho převzal z nápovědy [H-c-00431].",
+   "ms": 1320,
+   "ttft_ms": 195,
+   "tokens_out": 40
+  }
+ },
+ "all:-:Pomáhá u WX-300 restart?": {
+  "tokens": [
+   {
+    "t_ms": 280,
+    "text": "Ne. "
+   },
+   {
+    "t_ms": 332,
+    "text": "V "
+   },
+   {
+    "t_ms": 368,
+    "text": "hovoru "
+   },
+   {
+    "t_ms": 406,
+    "text": "[H-c-00412] "
+   },
+   {
+    "t_ms": 439,
+    "text": "restart "
+   },
+   {
+    "t_ms": 479,
+    "text": "nepomohl, "
+   },
+   {
+    "t_ms": 517,
+    "text": "pomohla "
+   },
+   {
+    "t_ms": 560,
+    "text": "až "
+   },
+   {
+    "t_ms": 589,
+    "text": "změna "
+   },
+   {
+    "t_ms": 629,
+    "text": "Typu "
+   },
+   {
+    "t_ms": 670,
+    "text": "připojení "
+   },
+   {
+    "t_ms": 724,
+    "text": "na "
+   },
+   {
+    "t_ms": 758,
+    "text": "VDSL "
+   },
+   {
+    "t_ms": 800,
+    "text": "ve "
+   },
+   {
+    "t_ms": 843,
+    "text": "Vzdálené "
+   },
+   {
+    "t_ms": 882,
+    "text": "správě "
+   },
+   {
+    "t_ms": 924,
+    "text": "[s17]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "H-c-00412",
+     "kind": "call",
+     "call": "c-00412",
+     "title": "WX-300 po aktualizaci firmwaru bez internetu a TV",
+     "verified": false
+    },
+    {
+     "ref": "s17",
+     "kind": "segment",
+     "call": "c-00412",
+     "seq": 17,
+     "t0": 91.88
+    }
+   ]
+  },
+  "done": {
+   "answer": "Ne. V hovoru [H-c-00412] restart nepomohl, pomohla až změna Typu připojení na VDSL ve Vzdálené správě [s17].",
+   "ms": 944,
+   "ttft_ms": 224,
+   "tokens_out": 27
+  }
+ },
+ "bot:internal:before:Nejde mi internet, modem bliká oranžově.": {
+  "tokens": [
+   {
+    "t_ms": 272,
+    "text": "Postupujte "
+   },
+   {
+    "t_ms": 312,
+    "text": "podle "
+   },
+   {
+    "t_ms": 357,
+    "text": "obecného "
+   },
+   {
+    "t_ms": 415,
+    "text": "postupu: "
+   },
+   {
+    "t_ms": 464,
+    "text": "ověřte "
+   },
+   {
+    "t_ms": 509,
+    "text": "kabely, "
+   },
+   {
+    "t_ms": 545,
+    "text": "restartujte "
+   },
+   {
+    "t_ms": 587,
+    "text": "modem "
+   },
+   {
+    "t_ms": 643,
+    "text": "a "
+   },
+   {
+    "t_ms": 693,
+    "text": "po "
+   },
+   {
+    "t_ms": 742,
+    "text": "pěti "
+   },
+   {
+    "t_ms": 776,
+    "text": "minutách "
+   },
+   {
+    "t_ms": 822,
+    "text": "zkontrolujte "
+   },
+   {
+    "t_ms": 879,
+    "text": "kontrolky "
+   },
+   {
+    "t_ms": 925,
+    "text": "[KB-07]. "
+   },
+   {
+    "t_ms": 961,
+    "text": "Oranžová "
+   },
+   {
+    "t_ms": 1009,
+    "text": "kontrolka "
+   },
+   {
+    "t_ms": 1055,
+    "text": "Internet "
+   },
+   {
+    "t_ms": 1106,
+    "text": "znamená, "
+   },
+   {
+    "t_ms": 1146,
+    "text": "že "
+   },
+   {
+    "t_ms": 1203,
+    "text": "modem "
+   },
+   {
+    "t_ms": 1249,
+    "text": "nenavázal "
+   },
+   {
+    "t_ms": 1281,
+    "text": "spojení "
+   },
+   {
+    "t_ms": 1318,
+    "text": "[KB-08]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "KB-07",
+     "kind": "kb",
+     "title": "Internet nefunguje – základní postup"
+    },
+    {
+     "ref": "KB-08",
+     "kind": "kb",
+     "title": "Kontrolky modemu a co znamenají"
+    }
+   ]
+  },
+  "done": {
+   "answer": "Postupujte podle obecného postupu: ověřte kabely, restartujte modem a po pěti minutách zkontrolujte kontrolky [KB-07]. Oranžová kontrolka Internet znamená, že modem nenavázal spojení [KB-08].",
+   "ms": 1338,
+   "ttft_ms": 239,
+   "tokens_out": 38
+  }
+ },
+ "bot:internal:after:Nejde mi internet, modem bliká oranžově.": {
+  "tokens": [
+   {
+    "t_ms": 311,
+    "text": "Neověřené "
+   },
+   {
+    "t_ms": 362,
+    "text": "řešení "
+   },
+   {
+    "t_ms": 409,
+    "text": "kolegy: "
+   },
+   {
+    "t_ms": 449,
+    "text": "u "
+   },
+   {
+    "t_ms": 477,
+    "text": "modemu "
+   },
+   {
+    "t_ms": 524,
+    "text": "WX-300 "
+   },
+   {
+    "t_ms": 563,
+    "text": "s "
+   },
+   {
+    "t_ms": 610,
+    "text": "firmwarem "
+   },
+   {
+    "t_ms": 645,
+    "text": "3.2.1 "
+   },
+   {
+    "t_ms": 688,
+    "text": "přepněte "
+   },
+   {
+    "t_ms": 729,
+    "text": "ve "
+   },
+   {
+    "t_ms": 775,
+    "text": "Vzdálené "
+   },
+   {
+    "t_ms": 814,
+    "text": "správě "
+   },
+   {
+    "t_ms": 860,
+    "text": "Typ "
+   },
+   {
+    "t_ms": 917,
+    "text": "připojení "
+   },
+   {
+    "t_ms": 950,
+    "text": "na "
+   },
+   {
+    "t_ms": 986,
+    "text": "VDSL "
+   },
+   {
+    "t_ms": 1028,
+    "text": "a "
+   },
+   {
+    "t_ms": 1066,
+    "text": "restartujte "
+   },
+   {
+    "t_ms": 1104,
+    "text": "modem "
+   },
+   {
+    "t_ms": 1161,
+    "text": "na "
+   },
+   {
+    "t_ms": 1201,
+    "text": "dálku "
+   },
+   {
+    "t_ms": 1240,
+    "text": "[H-c-00412]. "
+   },
+   {
+    "t_ms": 1280,
+    "text": "Restart "
+   },
+   {
+    "t_ms": 1335,
+    "text": "samotný "
+   },
+   {
+    "t_ms": 1376,
+    "text": "nepomáhá."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "H-c-00412",
+     "kind": "call",
+     "call": "c-00412",
+     "title": "WX-300 po aktualizaci firmwaru bez internetu a TV",
+     "verified": false
+    }
+   ]
+  },
+  "done": {
+   "answer": "Neověřené řešení kolegy: u modemu WX-300 s firmwarem 3.2.1 přepněte ve Vzdálené správě Typ připojení na VDSL a restartujte modem na dálku [H-c-00412]. Restart samotný nepomáhá.",
+   "ms": 1396,
+   "ttft_ms": 269,
+   "tokens_out": 42
+  }
+ },
+ "bot:customer:before:Nejde mi internet, modem bliká oranžově.": {
+  "tokens": [
+   {
+    "t_ms": 339,
+    "text": "Zkontrolujte "
+   },
+   {
+    "t_ms": 375,
+    "text": "prosím, "
+   },
+   {
+    "t_ms": 432,
+    "text": "že "
+   },
+   {
+    "t_ms": 481,
+    "text": "jsou "
+   },
+   {
+    "t_ms": 520,
+    "text": "kabely "
+   },
+   {
+    "t_ms": 565,
+    "text": "pevně "
+   },
+   {
+    "t_ms": 617,
+    "text": "zapojené, "
+   },
+   {
+    "t_ms": 663,
+    "text": "a "
+   },
+   {
+    "t_ms": 703,
+    "text": "modem "
+   },
+   {
+    "t_ms": 752,
+    "text": "na "
+   },
+   {
+    "t_ms": 801,
+    "text": "třicet "
+   },
+   {
+    "t_ms": 844,
+    "text": "vteřin "
+   },
+   {
+    "t_ms": 879,
+    "text": "vypněte. "
+   },
+   {
+    "t_ms": 922,
+    "text": "Pokud "
+   },
+   {
+    "t_ms": 957,
+    "text": "kontrolka "
+   },
+   {
+    "t_ms": 995,
+    "text": "bude "
+   },
+   {
+    "t_ms": 1034,
+    "text": "dál "
+   },
+   {
+    "t_ms": 1073,
+    "text": "blikat "
+   },
+   {
+    "t_ms": 1103,
+    "text": "oranžově, "
+   },
+   {
+    "t_ms": 1153,
+    "text": "rádi "
+   },
+   {
+    "t_ms": 1187,
+    "text": "vás "
+   },
+   {
+    "t_ms": 1217,
+    "text": "spojíme "
+   },
+   {
+    "t_ms": 1258,
+    "text": "s "
+   },
+   {
+    "t_ms": 1291,
+    "text": "operátorem "
+   },
+   {
+    "t_ms": 1340,
+    "text": "[KB-07]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "KB-07",
+     "kind": "kb",
+     "title": "Internet nefunguje – základní postup"
+    }
+   ]
+  },
+  "done": {
+   "answer": "Zkontrolujte prosím, že jsou kabely pevně zapojené, a modem na třicet vteřin vypněte. Pokud kontrolka bude dál blikat oranžově, rádi vás spojíme s operátorem [KB-07].",
+   "ms": 1360,
+   "ttft_ms": 290,
+   "tokens_out": 40
+  }
+ },
+ "bot:customer:after:Nejde mi internet, modem bliká oranžově.": {
+  "tokens": [
+   {
+    "t_ms": 316,
+    "text": "Po "
+   },
+   {
+    "t_ms": 359,
+    "text": "noční "
+   },
+   {
+    "t_ms": 391,
+    "text": "aktualizaci "
+   },
+   {
+    "t_ms": 441,
+    "text": "modemu "
+   },
+   {
+    "t_ms": 491,
+    "text": "WX-300 "
+   },
+   {
+    "t_ms": 532,
+    "text": "je "
+   },
+   {
+    "t_ms": 584,
+    "text": "potřeba "
+   },
+   {
+    "t_ms": 617,
+    "text": "změnit "
+   },
+   {
+    "t_ms": 664,
+    "text": "jedno "
+   },
+   {
+    "t_ms": 704,
+    "text": "nastavení. "
+   },
+   {
+    "t_ms": 736,
+    "text": "Opravíme "
+   },
+   {
+    "t_ms": 790,
+    "text": "ho "
+   },
+   {
+    "t_ms": 827,
+    "text": "na "
+   },
+   {
+    "t_ms": 874,
+    "text": "dálku "
+   },
+   {
+    "t_ms": 910,
+    "text": "za "
+   },
+   {
+    "t_ms": 946,
+    "text": "pár "
+   },
+   {
+    "t_ms": 990,
+    "text": "minut, "
+   },
+   {
+    "t_ms": 1035,
+    "text": "stačí "
+   },
+   {
+    "t_ms": 1063,
+    "text": "nám "
+   },
+   {
+    "t_ms": 1119,
+    "text": "zavolat "
+   },
+   {
+    "t_ms": 1175,
+    "text": "nebo "
+   },
+   {
+    "t_ms": 1219,
+    "text": "kliknout "
+   },
+   {
+    "t_ms": 1261,
+    "text": "na "
+   },
+   {
+    "t_ms": 1310,
+    "text": "Spojit "
+   },
+   {
+    "t_ms": 1367,
+    "text": "s "
+   },
+   {
+    "t_ms": 1399,
+    "text": "operátorem "
+   },
+   {
+    "t_ms": 1435,
+    "text": "[RB-1]."
+   }
+  ],
+  "citations": {
+   "items": [
+    {
+     "ref": "RB-1",
+     "kind": "runbook",
+     "title": "WX-300 bez internetu po firmwaru 3.2.1",
+     "verified": true
+    }
+   ]
+  },
+  "done": {
+   "answer": "Po noční aktualizaci modemu WX-300 je potřeba změnit jedno nastavení. Opravíme ho na dálku za pár minut, stačí nám zavolat nebo kliknout na Spojit s operátorem [RB-1].",
+   "ms": 1455,
+   "ttft_ms": 268,
+   "tokens_out": 43
+  }
+ }
+}
