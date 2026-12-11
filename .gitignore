@@ -1,0 +1,16 @@
+/bin/
+/dist/
+/bundle/
+/run/
+/dataset
+.env
+*.local.yaml
+web/node_modules/
+web/.svelte-kit/
+web/build/
+web/test-results/
+web/playwright-report/
+recordings/*.jsonl
+!recordings/demo-*.jsonl
+internal/webui/dist/*
+!internal/webui/dist/.keep

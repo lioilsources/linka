@@ -1,0 +1,33 @@
+# Linka configuration. Values measured in INVENTORY.md; thresholds updated by `linka eval`.
+tenant: jiskra
+listen: ":8700"
+dataset: ./dataset
+db:
+  url: postgres://linka:linka@127.0.0.1:15432/linka?sslmode=disable
+llm:
+  base_url: http://127.0.0.1:8000/v1
+  model: qwen3-30b-a3b
+  concurrency: 16
+  timeout_s: 60
+embed:
+  base_url: http://127.0.0.1:8002/v1
+  model: qwen3-embed
+  dim: 1024
+  query_instruction: "Najdi vyřešený případ zákaznické podpory se stejným problémem"
+asr:
+  base_url: http://127.0.0.1:8001/v1
+  model: deepdml/faster-whisper-large-v3-turbo-ct2
+  language: cs
+  prompt: "Jiskra Mobil, Jiskra Doma, modem WX-300, Vzdálená správa, typ připojení VDSL, firmware"
+dcgm_url: http://127.0.0.1:9400/metrics
+gpu:
+  price_czk_per_hour: 55   # D6: deck value, to be confirmed
+assist:
+  tau_show: 0.62           # start estimate, calibrated by `linka eval hints`
+  min_words: 12
+  window_words: 60
+  min_interval_s: 2
+cluster:
+  tau_cluster: 0.80        # calibrated by `linka eval clusters`
+director:
+  key_env: LINKA_DIRECTOR_KEY
