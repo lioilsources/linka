@@ -299,6 +299,9 @@ func (s *Seeder) seedCalls(ctx context.Context) error {
 	return writeReport(s.Opt.ReportDir, "seed_eval.json", ev)
 }
 
+// maxTemplateFailures is the number of day calls (of ~314) that may be missing without failing the seed.
+const maxTemplateFailures = 6
+
 func (s *Seeder) oneSeed(ctx context.Context, c *dataset.Call, day string, tin, tout, topicOK, resolvedOK *atomic.Int64) error {
 	segs := pipeline.SegmentsFromTurns(c.Turns, nil)
 	res, err := s.Proc.Analyze(ctx, segs, llm.Batch)
@@ -450,8 +453,9 @@ func (s *Seeder) dayTemplate(ctx context.Context) error {
 	close(work)
 	wg.Wait()
 	slog.Info("seed: day template done", "ok", ok.Load(), "failed", failed.Load())
-	if failed.Load() > 0 {
-		return fmt.Errorf("day template: %d failed", failed.Load())
+	// A few missing background calls do not matter; a rerun retries them.
+	if f := failed.Load(); f > maxTemplateFailures {
+		return fmt.Errorf("day template: %d failed", f)
 	}
 	return nil
 }

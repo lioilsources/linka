@@ -40,7 +40,7 @@ Piš česky, krátké věty.
 - issue_signature: nejvýš 12 slov, porucha + služba nebo zařízení + okolnost, bez jmen a čísel zákazníka.
 - symptoms: nejvýš 3 krátké formulace slovy zákazníka.
 - resolved: true jen když byl problém během hovoru skutečně vyřešen nebo zodpovězen.
-- resolution_steps: nejvýš 6 kroků, které vedly k vyřešení, jako pokyny kolegovi v rozkazovacím způsobu, každý nejvýš 18 slov. Kroky, které nepomohly, nepiš.
+- resolution_steps: jen zásahy, které vedly k vyřešení, jako pokyny kolegovi v rozkazovacím způsobu, každý nejvýš 18 slov. Obvykle stačí 1 až 4, nejvýš 6. Nepiš ověření totožnosti, pozdrav, empatii ani kroky, které nepomohly. Když se problém nevyřešil, vrať prázdný seznam.
 - sentiment: nálada zákazníka na začátku a na konci od -2 do 2, turning_point_seq = číslo repliky, kde se nálada obrátila.
 - qa: přesně 6 položek v pořadí greeting, identity_check, empathy, clear_steps, recap, closing. U každé uveď číslo repliky jako důkaz (evidence_seq). identity_check splní jen ověření totožnosti dřív, než operátor sdělí nebo změní cokoli o službě zákazníka.
 - crm_note: nejvýš 40 slov. followup_sms: nejvýš 160 znaků nebo null.
@@ -71,7 +71,8 @@ type AnalysisResult struct {
 	TokensOut int
 }
 
-// Analyze runs the call analysis (temperature 0, seed 7, max_tokens 900, json_schema).
+// Analyze runs the call analysis (temperature 0, seed 7, json_schema); the retry changes the
+// seed and raises the token limit, because an identical request fails identically.
 func (p *Processor) Analyze(ctx context.Context, segs []model.Segment, prio llm.Priority) (*AnalysisResult, error) {
 	if len(segs) == 0 {
 		return nil, errors.New("analyze: empty transcript")
@@ -79,7 +80,7 @@ func (p *Processor) Analyze(ctx context.Context, segs []model.Segment, prio llm.
 	user := "Témata: " + strings.Join(p.TopicIDs, ", ") + "\n\nPřepis:\n" + TranscriptText(segs, false)
 	req := llm.Request{
 		Messages:    []llm.Message{{Role: "system", Content: analysisSystem}, {Role: "user", Content: user}},
-		Temperature: 0, Seed: llm.Ptr(7), MaxTokens: 900,
+		Temperature: 0, Seed: llm.Ptr(7), MaxTokens: 1500,
 		JSONSchema: p.schema, SchemaName: "CallAnalysis", Priority: prio,
 	}
 	if p.BatchJSONObject && prio == llm.Batch {
@@ -103,7 +104,8 @@ func (p *Processor) Analyze(ctx context.Context, segs []model.Segment, prio llm.
 			res.Latency = time.Since(start)
 			return res, nil
 		}
-		lastErr = err
+		lastErr = fmt.Errorf("%w (finish_reason %s, %d tokens)", err, resp.FinishReason, resp.Usage.CompletionTokens)
+		req.Seed, req.Temperature, req.MaxTokens = llm.Ptr(8), 0.3, 2200
 		// Fall back to the strict schema on retry.
 		req.JSONSchema, req.JSONObject = p.schema, false
 	}

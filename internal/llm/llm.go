@@ -55,6 +55,8 @@ type Response struct {
 	Usage   Usage
 	Latency time.Duration
 	TTFT    time.Duration
+	// FinishReason is set for non-streamed calls; "length" means the output was cut.
+	FinishReason string
 }
 
 type Client struct {
@@ -176,7 +178,8 @@ func (c *Client) chatOnce(ctx context.Context, req Request) (*Response, error) {
 		return nil, errors.New("llm: no choices")
 	}
 	lat := time.Since(start)
-	return &Response{Content: out.Choices[0].Message.Content, Usage: out.Usage, Latency: lat, TTFT: lat}, nil
+	return &Response{Content: out.Choices[0].Message.Content, Usage: out.Usage, Latency: lat, TTFT: lat,
+		FinishReason: out.Choices[0].FinishReason}, nil
 }
 
 // Stream runs a streaming completion, calling onToken for each content delta.
