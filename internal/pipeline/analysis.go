@@ -6,6 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
+	"regexp"
 	"strings"
 	"time"
 
@@ -37,7 +38,7 @@ Vrať jen JSON podle schématu. Co v přepisu není, nevyplňuj (použij null ne
 Piš česky, krátké věty.
 - summary: nejvýš 60 slov.
 - topic: jedno téma ze seznamu.
-- issue_signature: nejvýš 12 slov, porucha + služba nebo zařízení + okolnost, bez jmen a čísel zákazníka.
+- issue_signature: nejvýš 12 slov, co zákazník hlásí (příznak) + služba nebo zařízení + okolnost, bez jmen a čísel zákazníka. Nepiš příčinu ani řešení, ty patří do root_cause a resolution_steps. Příklad: „nejde internet ani TV, modem WX-300 bliká oranžově“.
 - symptoms: nejvýš 3 krátké formulace slovy zákazníka.
 - resolved: true jen když byl problém během hovoru skutečně vyřešen nebo zodpovězen.
 - resolution_steps: jen zásahy, které vedly k vyřešení, jako pokyny kolegovi v rozkazovacím způsobu, každý nejvýš 18 slov. Obvykle stačí 1 až 4, nejvýš 6. Nepiš ověření totožnosti, pozdrav, empatii ani kroky, které nepomohly. Když se problém nevyřešil, vrať prázdný seznam.
@@ -142,7 +143,7 @@ func ParseAnalysis(content string, topics []string, segs []model.Segment) (*mode
 	}
 	a.Symptoms = capList(a.Symptoms, 3)
 	a.Products = capList(a.Products, 4)
-	a.ResolutionSteps = capList(a.ResolutionSteps, 6)
+	a.ResolutionSteps = capList(dropRoutineSteps(a.ResolutionSteps), 6)
 	a.Sentiment.Start = clamp(a.Sentiment.Start, -2, 2)
 	a.Sentiment.End = clamp(a.Sentiment.End, -2, 2)
 	valid := map[int]bool{}
@@ -185,6 +186,19 @@ func ParseAnalysis(content string, topics []string, segs []model.Segment) (*mode
 		a.FollowupSMS = &s
 	}
 	return &a, nil
+}
+
+// routineStep matches steps every call has (identity check, greeting, empathy); they are not a fix.
+var routineStep = regexp.MustCompile(`(?i)totožnost|identit|pozdrav|rozlouč|empati`)
+
+func dropRoutineSteps(l []string) []string {
+	out := l[:0:0]
+	for _, s := range l {
+		if !routineStep.MatchString(s) {
+			out = append(out, s)
+		}
+	}
+	return out
 }
 
 func capList(l []string, n int) []string {
