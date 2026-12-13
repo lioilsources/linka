@@ -130,7 +130,7 @@ func (p *Processor) MaskAndEmbed(ctx context.Context, call *dataset.Call, segs [
 	for _, c := range out.Chunks {
 		texts = append(texts, c.Text)
 	}
-	texts = append(texts, ma.IssueSignature)
+	texts = append(texts, ClusterText(ma))
 	hasSol := a.Resolved && len(ma.ResolutionSteps) > 0
 	if hasSol {
 		texts = append(texts, model.SolutionText(ma.IssueSignature, ma.Symptoms))
@@ -157,6 +157,16 @@ func (p *Processor) MaskAndEmbed(ctx context.Context, call *dataset.Call, segs [
 		}
 	}
 	return out, nil
+}
+
+// ClusterText is what clusters compare: the reported symptom plus the root cause, so that a new
+// incident with familiar symptoms (e.g. "no internet, modem blinks") still forms its own cluster.
+// Hints use the solution text (symptoms only) instead.
+func ClusterText(a *model.Analysis) string {
+	if a.RootCause != nil && strings.TrimSpace(*a.RootCause) != "" {
+		return a.IssueSignature + "; příčina: " + strings.TrimSpace(*a.RootCause)
+	}
+	return a.IssueSignature
 }
 
 // BuildChunks: one summary document plus windows of 6 turns overlapping by 1 (plan §7.1).

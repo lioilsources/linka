@@ -23,12 +23,12 @@ dcgm_url: http://127.0.0.1:9400/metrics
 gpu:
   price_czk_per_hour: 55   # D6: deck value, to be confirmed
 assist:
-  tau_show: 0.62           # start estimate, calibrated by `linka eval hints`
+  tau_show: 0.74           # linka eval hints 2026-12-13: precision 0.91, coverage 0.32
   min_words: 12
   window_words: 60
   min_interval_s: 2
 cluster:
-  tau_cluster: 0.80        # calibrated by `linka eval clusters`
+  tau_cluster: 0.80        # 2026-12-13: incident A in one cluster, purity 0.95, detected live at B6
 director:
   key_env: LINKA_DIRECTOR_KEY
 audio:

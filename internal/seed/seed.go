@@ -334,7 +334,7 @@ func (s *Seeder) oneSeed(ctx context.Context, c *dataset.Call, day string, tin, 
 // knownClusters builds run-0 clusters from seed calls grouped by truth.cluster_key (centroid of
 // the analysed, masked issue signatures).
 func (s *Seeder) knownClusters(ctx context.Context) error {
-	rows, err := s.Store.DB.Query(ctx, `SELECT c.id, c.truth->>'cluster_key', a.body->>'issue_signature', c.st_end
+	rows, err := s.Store.DB.Query(ctx, `SELECT c.id, c.truth->>'cluster_key', a.body->>'issue_signature' || COALESCE('; příčina: ' || NULLIF(btrim(a.body->>'root_cause'), ''), ''), c.st_end
 		FROM calls c JOIN analyses a ON a.tenant_id=c.tenant_id AND a.run_id=c.run_id AND a.call_id=c.id
 		WHERE c.tenant_id=$1 AND c.run_id=0 AND c.kind='seed'`, s.Store.Tenant)
 	if err != nil {
