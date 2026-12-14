@@ -93,6 +93,8 @@
 		height: 100dvh;
 		display: grid;
 		grid-template-rows: auto 1fr auto;
+		/* minmax(0) keeps long nowrap footer text from widening the page */
+		grid-template-columns: minmax(0, 1fr);
 		overflow: hidden;
 	}
 	main {

@@ -71,7 +71,8 @@
 				boundaryGap: false,
 				axisLine: { lineStyle: { color: C.line } },
 				axisTick: { show: false },
-				axisLabel: { ...axisText, interval: 2 }
+				// One label per two hours; 5-minute buckets would overlap.
+				axisLabel: { ...axisText, interval: (_i: number, v: string) => v.endsWith(':00') && Number(v.slice(0, 2)) % 2 === 0 }
 			},
 			yAxis: {
 				type: 'value',
