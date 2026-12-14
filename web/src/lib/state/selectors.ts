@@ -240,6 +240,12 @@ export function benchCallsPerHour(state: AppStateJson | null): number | null {
 	return null;
 }
 
+/** A positive number from report/bench.json, or null. */
+export function benchNumber(state: AppStateJson | null, key: string): number | null {
+	const v = (state?.measured?.bench as Record<string, unknown> | null | undefined)?.[key];
+	return typeof v === 'number' && v > 0 ? v : null;
+}
+
 /** Kč per call = GPU price per hour ÷ measured calls per hour. Null when unmeasured. */
 export function czkPerCall(state: AppStateJson | null): number | null {
 	const price = state?.config?.gpu_price_czk_per_hour;

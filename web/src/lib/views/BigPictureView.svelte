@@ -4,6 +4,7 @@
 	import {
 		ahtByPhase,
 		benchCallsPerHour,
+		benchNumber,
 		czkPerCall,
 		fmtClock,
 		fmtDur,
@@ -36,6 +37,7 @@
 	const proc = $derived(processed(core));
 	const kc = $derived(czkPerCall(st));
 	const cph = $derived(benchCallsPerHour(st));
+	const asrSpeed = $derived(benchNumber(st, 'audio_s_per_gpu_s'));
 	const price = $derived(st?.config.gpu_price_czk_per_hour ?? null);
 
 	// ---- (1) volume ----
@@ -219,9 +221,10 @@
 			<span class="s">medián od repliky</span>
 		</div>
 		<div class="ctr">
-			<span class="k">Vytížení karty</span>
-			<span class="v mono">{core.gpu ? `${fmtNum(core.gpu.util)} %` : '—'}</span>
-			<span class="s">{core.gpu ? `${fmtNum(core.gpu.mem_used_gb, 1)} z ${fmtNum(core.gpu.mem_total_gb ?? null, 0)} GB paměti` : ''}</span>
+			<!-- The demo barely loads the GPU, so show measured speech-to-text speed instead of live utilisation. -->
+			<span class="k">Přepis řeči</span>
+			<span class="v mono">{asrSpeed != null ? `${fmtNum(asrSpeed)}×` : '—'}</span>
+			<span class="s">{asrSpeed != null ? 'rychleji než hovor, jedna karta' : 'zatím neměřeno'}</span>
 		</div>
 		<div class="ctr cost">
 			<span class="k">Cena za hovor</span>
@@ -331,7 +334,7 @@
 		{:else}
 			<div class="calm">
 				<h3 class="panel-title">Runbook</h3>
-				<p class="faint">Vznikne, až nový případ vyřeší aspoň dva hovory.</p>
+				<p class="faint">Vznikne, jakmile nový případ vyřeší první hovor.</p>
 			</div>
 		{/if}
 	</section>
