@@ -21,7 +21,7 @@ var jsonMarshal = json.Marshal
 const (
 	incidentMinCalls  = 5
 	incidentWindowS   = 1800
-	runbookFirstAt    = 2
+	runbookFirstAt    = 1 // live 14.12.: with 2 the wave reached its 2nd resolved call only after the presenter approves (B7)
 	runbookEvery      = 3
 	runbookMaxVersion = 3
 )
