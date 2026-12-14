@@ -78,6 +78,8 @@ func (p *Processor) PostCall(ctx context.Context, call *dataset.Call, segs []mod
 	asg := p.clusterStep(ctx, rs, id, ix.SigEmbedding, ix.MaskedA.IssueSignature, a.Resolved, st, solID)
 	p.publish("pipeline.stage", id, stage("cluster", "done", int(time.Since(t2).Milliseconds()), 0, 0))
 
+	// Incident first: only incident clusters get a runbook (needsRunbook).
+	p.maybeIncident(ctx, rs, asg.Cluster.ID, st)
 	// Live calls draft the runbook inline so the flow view shows the stage.
 	if p.needsRunbook(rs, asg.Cluster.ID) {
 		p.publish("pipeline.stage", id, stage("runbook", "start", 0, 0, 0))
@@ -85,7 +87,6 @@ func (p *Processor) PostCall(ctx context.Context, call *dataset.Call, segs []mod
 		tin, tout := p.draftRunbook(ctx, rs, asg.Cluster.ID)
 		p.publish("pipeline.stage", id, stage("runbook", "done", int(time.Since(t3).Milliseconds()), tin, tout))
 	}
-	p.maybeIncident(ctx, rs, asg.Cluster.ID, st)
 
 	p.publish("call.completed", id, events.M{
 		"topic": a.Topic, "cluster_id": asg.Cluster.ID, "resolved": a.Resolved, "aht_s": int(call.DurationS + 0.5),
@@ -151,11 +152,11 @@ func (p *Processor) CompleteTemplate(ctx context.Context, t *store.TemplateCall,
 		solID = &so.ID
 	}
 	asg := p.clusterStep(ctx, rs, call.ID, t.SigEmbedding, a.IssueSignature, a.Resolved, st, solID)
+	p.maybeIncident(ctx, rs, asg.Cluster.ID, st)
 	if p.needsRunbook(rs, asg.Cluster.ID) {
 		// Background: do not stall the scenario clock.
 		go p.draftRunbook(context.WithoutCancel(ctx), rs, asg.Cluster.ID)
 	}
-	p.maybeIncident(ctx, rs, asg.Cluster.ID, st)
 	p.publish("call.completed", call.ID, events.M{
 		"topic": a.Topic, "cluster_id": asg.Cluster.ID, "resolved": a.Resolved, "aht_s": int(call.DurationS + 0.5),
 		"region": call.Customer.Region, "device": call.Customer.Device, "firmware": call.Customer.Firmware,

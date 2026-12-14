@@ -21,7 +21,7 @@ var jsonMarshal = json.Marshal
 const (
 	incidentMinCalls  = 5
 	incidentWindowS   = 1800
-	runbookFirstAt    = 1 // live 14.12.: with 2 the wave reached its 2nd resolved call only after the presenter approves (B7)
+	runbookFirstAt    = 1 // live 14.12.: with 2 the wave got its 2nd resolved call only after the approval beat (B7)
 	runbookEvery      = 3
 	runbookMaxVersion = 3
 )
@@ -32,7 +32,9 @@ func (p *Processor) needsRunbook(rs *RunState, clusterID string) bool {
 	need := false
 	rs.Clusters.With(func() {
 		cl := rs.Clusters.byID[clusterID]
-		if cl == nil || cl.Status != "emerging" || cl.RunbookApproved {
+		// Only incident clusters get a runbook: drafting one for every small emerging cluster
+		// floods the stage with RB-n cards and loads the model during the wave.
+		if cl == nil || cl.Status != "emerging" || cl.RunbookApproved || cl.IncidentID == nil {
 			return
 		}
 		switch {
