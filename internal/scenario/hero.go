@@ -262,7 +262,10 @@ func (h *Hero) liveState(ctx context.Context, callID string, snapshot func() []m
 		resp, err := h.LLM.Chat(ctx, llm.Request{
 			Messages: []llm.Message{
 				{Role: "system", Content: "Z části přepisu hovoru urči téma (jedno z: " + strings.Join(h.Proc.TopicIDs, ", ") +
-					"), krátký popis problému (nejvýš 12 slov, bez jmen) a náladu zákazníka od -2 do 2. Vrať jen JSON."},
+					"), krátký popis problému (nejvýš 12 slov, co zákazník hlásí, bez jmen) a náladu zákazníka. " +
+					"Náladu posuď jen z replik zákazníka, zdvořilost operátora nepočítej: -2 rozzlobený (stěžuje si, zvyšuje hlas, vyhrožuje odchodem), " +
+					"-1 podrážděný nebo netrpělivý, 0 neutrální, 1 spokojený (problém je vyřešen nebo děkuje), 2 nadšený. " +
+					"Dokud problém není vyřešený, nálada je nejvýš 0. Vrať jen JSON."},
 				{Role: "user", Content: pipeline.TranscriptText(segs, false)},
 			},
 			Temperature: 0, Seed: llm.Ptr(7), MaxTokens: 80, JSONSchema: liveStateSchema, SchemaName: "LiveState",

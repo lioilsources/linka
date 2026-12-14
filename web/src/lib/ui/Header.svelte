@@ -1,12 +1,14 @@
 <script lang="ts">
 	import { useApp } from '../ctx';
-	import { fmtClock, fmtNum, stepForBeat } from '../state/selectors';
+	import { benchCallsPerHour, fmtClock, fmtNum, stepForBeat } from '../state/selectors';
 	import StoryLine from './StoryLine.svelte';
 
 	const app = useApp();
 	const core = $derived(app.core);
 	const gpu = $derived(core.gpu);
 	const live = $derived(app.mode === 'live');
+	// The demo itself barely loads the GPU, so the header shows measured capacity; live utilisation stays in the tooltip.
+	const cph = $derived(benchCallsPerHour(app.state));
 </script>
 
 <header class="top">
@@ -33,10 +35,9 @@
 			<span class="mono">{fmtClock(core.st)}</span>
 			{#if core.speed > 1.5}<span class="speed mono">{fmtNum(core.speed)}×</span>{/if}
 		</div>
-		<div class="gpu" title="Vytížení karty L40S">
-			<span class="k">Karta</span>
-			<span class="bar"><span style:width="{gpu ? Math.min(100, gpu.util) : 0}%"></span></span>
-			<span class="mono v">{gpu ? `${fmtNum(gpu.util)} %` : '—'}</span>
+		<div class="gpu" title={`Jedna karta L40S, změřeno v benchmarku. Vytížení teď: ${gpu ? fmtNum(gpu.util) + ' %' : '—'}`}>
+			<span class="k">Jedna karta</span>
+			<span class="mono v">{cph ? `${fmtNum(cph)} hovorů/h` : gpu ? `${fmtNum(gpu.util)} %` : '—'}</span>
 		</div>
 	</div>
 </header>
@@ -121,25 +122,13 @@
 	}
 	.gpu {
 		display: grid;
-		grid-template-columns: auto 4.5rem 3.4rem;
+		grid-template-columns: auto auto;
 		align-items: center;
 		gap: 0.5rem;
 		font-size: 0.8rem;
 	}
 	.gpu .k {
 		color: var(--ink-3);
-	}
-	.bar {
-		height: 0.4rem;
-		background: var(--bg-3);
-		border-radius: 1rem;
-		overflow: hidden;
-	}
-	.bar span {
-		display: block;
-		height: 100%;
-		background: var(--teal);
-		transition: width 600ms var(--ease);
 	}
 	.v {
 		text-align: right;

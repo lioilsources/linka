@@ -18,7 +18,7 @@ asr:
   base_url: http://127.0.0.1:8001/v1
   model: deepdml/faster-whisper-large-v3-turbo-ct2
   language: cs
-  prompt: "Jiskra Mobil, Jiskra Doma, modem WX-300, Vzdálená správa, typ připojení VDSL, firmware"
+  prompt: "Jiskra Mobil, tarif Jiskra Doma s televizí, číslo u smlouvy, modem WX-300, Vzdálená správa, typ připojení Automaticky nebo VDSL, firmware. Ve tři mám hovor."
 dcgm_url: http://127.0.0.1:9400/metrics
 gpu:
   price_czk_per_hour: 55   # D6: deck value, to be confirmed
