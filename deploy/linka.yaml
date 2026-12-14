@@ -23,7 +23,7 @@ dcgm_url: http://127.0.0.1:9400/metrics
 gpu:
   price_czk_per_hour: 55   # D6: deck value, to be confirmed
 assist:
-  tau_show: 0.74           # linka eval hints 2026-12-13: precision 0.91, coverage 0.32
+  tau_show: 0.73           # linka eval hints 2026-12-14: precision 0.90, coverage 0.34
   min_words: 12
   window_words: 60
   min_interval_s: 2
