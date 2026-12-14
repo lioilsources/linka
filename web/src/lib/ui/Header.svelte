@@ -35,7 +35,7 @@
 			<span class="mono">{fmtClock(core.st)}</span>
 			{#if core.speed > 1.5}<span class="speed mono">{fmtNum(core.speed)}×</span>{/if}
 		</div>
-		<div class="gpu" title={`Jedna karta L40S, změřeno v benchmarku. Vytížení teď: ${gpu ? fmtNum(gpu.util) + ' %' : '—'}`}>
+		<div class="gpu" title={`Celý hovor včetně přepisu řeči na jedné kartě L40S, změřeno v benchmarku. Vytížení teď: ${gpu ? fmtNum(gpu.util) + ' %' : '—'}`}>
 			<span class="k">Jedna karta</span>
 			<span class="mono v">{cph ? `${fmtNum(cph)} hovorů/h` : gpu ? `${fmtNum(gpu.util)} %` : '—'}</span>
 		</div>

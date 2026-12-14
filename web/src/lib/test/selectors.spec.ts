@@ -27,6 +27,8 @@ describe('selectors', () => {
 		expect(czkPerCall(st)).toBeNull();
 		st.measured.bench = { calls_per_hour: 400 };
 		expect(czkPerCall(st)).toBeCloseTo(0.1375);
+		st.measured.bench = { calls_per_hour: 400, calls_per_hour_with_asr: 200 };
+		expect(czkPerCall(st)).toBeCloseTo(0.275);
 		st.config.gpu_price_czk_per_hour = null;
 		expect(czkPerCall(st)).toBeNull();
 	});

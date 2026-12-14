@@ -229,11 +229,11 @@ export function incidentStatus(core: CoreState, clusterId: string): IncidentStat
 	return 'none';
 }
 
-/** Read calls/hour from report/bench.json; field name is not fixed by the contract. */
+/** Read calls/hour from report/bench.json; prefers the figure that includes speech-to-text (whole call). */
 export function benchCallsPerHour(state: AppStateJson | null): number | null {
 	const b = state?.measured?.bench as Record<string, unknown> | null | undefined;
 	if (!b) return null;
-	for (const k of ['calls_per_hour', 'calls_per_h', 'calls_per_hour_per_gpu']) {
+	for (const k of ['calls_per_hour_with_asr', 'calls_per_hour', 'calls_per_h', 'calls_per_hour_per_gpu']) {
 		const v = b[k];
 		if (typeof v === 'number' && v > 0) return v;
 	}
