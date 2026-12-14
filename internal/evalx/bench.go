@@ -8,9 +8,11 @@ import (
 	"os"
 	"path/filepath"
 	"sort"
+	"strings"
 	"sync"
 	"sync/atomic"
 	"time"
+	"unicode"
 
 	"linka/internal/asr"
 	"linka/internal/audio"
@@ -21,24 +23,26 @@ import (
 
 // BenchReport is report/bench.json (contracts/api.md 1.1 measured.bench).
 type BenchReport struct {
-	CallsPerHour         float64 `json:"calls_per_hour"`
-	AudioSPerGPUS        float64 `json:"audio_s_per_gpu_s"`
-	GenTokensPerS        float64 `json:"gen_tokens_per_s"`
-	IndexP50MS           int     `json:"index_p50_ms"`
-	IndexP95MS           int     `json:"index_p95_ms"`
-	HintFirstP50MS       int     `json:"hint_first_p50_ms"`
-	Concurrency          int     `json:"concurrency"`
-	MeasuredAt           string  `json:"measured_at"`
-	CallsPerHourWithASR  float64 `json:"calls_per_hour_with_asr"`
-	IndexSingleP50MS     int     `json:"index_single_p50_ms"`
-	Calls                int     `json:"calls"`
-	Failed               int     `json:"failed"`
-	WallS                float64 `json:"wall_s"`
-	AudioS               float64 `json:"audio_s"`
-	AudioWallS           float64 `json:"audio_wall_s"`
-	AvgCallDurationS     float64 `json:"avg_call_duration_s"`
-	Model                string  `json:"model"`
-	Note                 string  `json:"note"`
+	CallsPerHour        float64 `json:"calls_per_hour"`
+	AudioSPerGPUS       float64 `json:"audio_s_per_gpu_s"`
+	GenTokensPerS       float64 `json:"gen_tokens_per_s"`
+	IndexP50MS          int     `json:"index_p50_ms"`
+	IndexP95MS          int     `json:"index_p95_ms"`
+	HintFirstP50MS      int     `json:"hint_first_p50_ms"`
+	Concurrency         int     `json:"concurrency"`
+	MeasuredAt          string  `json:"measured_at"`
+	CallsPerHourWithASR float64 `json:"calls_per_hour_with_asr"`
+	IndexSingleP50MS    int     `json:"index_single_p50_ms"`
+	Calls               int     `json:"calls"`
+	Failed              int     `json:"failed"`
+	WallS               float64 `json:"wall_s"`
+	AudioS              float64 `json:"audio_s"`
+	AudioWallS          float64 `json:"audio_wall_s"`
+	ASRWER              float64 `json:"asr_wer"`
+	ASRWERCalls         int     `json:"asr_wer_calls"`
+	AvgCallDurationS    float64 `json:"avg_call_duration_s"`
+	Model               string  `json:"model"`
+	Note                string  `json:"note"`
 }
 
 // Bench runs the after-call pipeline (analysis → mask → index embeddings, no DB writes) over
@@ -113,12 +117,13 @@ func (e *Evaluator) Bench(ctx context.Context, proc *pipeline.Processor, a *asr.
 
 	// ASR throughput over the day audio (all segments, concurrency 8).
 	if a != nil {
-		audioS, wallS, err := benchASR(ctx, e.DS, a)
+		audioS, wallS, wer, werCalls, err := benchASR(ctx, e.DS, a)
 		if err != nil {
 			slog.Warn("bench asr", "err", err)
 		} else if wallS > 0 {
 			rep.AudioS, rep.AudioWallS = round3(audioS), round3(wallS)
 			rep.AudioSPerGPUS = round3(audioS / wallS)
+			rep.ASRWER, rep.ASRWERCalls = round3(wer), werCalls
 		}
 	}
 	if rep.CallsPerHour > 0 && rep.AudioSPerGPUS > 0 && rep.AvgCallDurationS > 0 {
@@ -161,8 +166,13 @@ func benchOne(ctx context.Context, proc *pipeline.Processor, c *dataset.Call, pr
 	return err
 }
 
-func benchASR(ctx context.Context, ds *dataset.Dataset, a *asr.Client) (audioS, wallS float64, err error) {
-	var segs []audio.Segment
+func benchASR(ctx context.Context, ds *dataset.Dataset, a *asr.Client) (audioS, wallS, wer float64, werCalls int, err error) {
+	type job struct {
+		call int
+		seg  audio.Segment
+	}
+	var jobs []job
+	var refs []string
 	for i := range ds.Day {
 		c := &ds.Day[i]
 		if c.Audio == nil {
@@ -174,37 +184,107 @@ func benchASR(ctx context.Context, ds *dataset.Dataset, a *asr.Client) (audioS, 
 		}
 		s, _, err := audio.Cut(ctx, p, audio.DefaultParams)
 		if err != nil {
-			return 0, 0, err
+			return 0, 0, 0, 0, err
 		}
-		segs = append(segs, s...)
+		var ref []string
+		for _, t := range c.Turns {
+			ref = append(ref, t.Text)
+		}
+		for _, g := range s {
+			jobs = append(jobs, job{len(refs), g})
+		}
+		refs = append(refs, strings.Join(ref, " "))
 	}
-	if len(segs) == 0 {
-		return 0, 0, fmt.Errorf("no day audio")
+	if len(jobs) == 0 {
+		return 0, 0, 0, 0, fmt.Errorf("no day audio")
 	}
-	sort.Slice(segs, func(i, j int) bool { return segs[i].T1-segs[i].T0 > segs[j].T1-segs[j].T0 })
-	work := make(chan audio.Segment)
+	hyp := make([]map[float64]string, len(refs))
+	for i := range hyp {
+		hyp[i] = map[float64]string{}
+	}
+	order := append([]job(nil), jobs...)
+	sort.Slice(order, func(i, j int) bool { return order[i].seg.T1-order[i].seg.T0 > order[j].seg.T1-order[j].seg.T0 })
+	work := make(chan job)
 	var wg sync.WaitGroup
+	var mu sync.Mutex
 	var firstErr atomic.Value
 	start := time.Now()
 	for range 8 {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
-			for s := range work {
-				if _, err := a.Transcribe(ctx, s.WAV); err != nil && firstErr.Load() == nil {
-					firstErr.Store(err)
+			for j := range work {
+				text, err := a.Transcribe(ctx, j.seg.WAV)
+				if err != nil {
+					if firstErr.Load() == nil {
+						firstErr.Store(err)
+					}
+					continue
 				}
+				mu.Lock()
+				hyp[j.call][j.seg.T0] = text
+				mu.Unlock()
 			}
 		}()
 	}
-	for _, s := range segs {
-		audioS += s.T1 - s.T0
-		work <- s
+	for _, j := range order {
+		audioS += j.seg.T1 - j.seg.T0
+		work <- j
 	}
 	close(work)
 	wg.Wait()
 	if e := firstErr.Load(); e != nil {
-		return 0, 0, e.(error)
+		return 0, 0, 0, 0, e.(error)
 	}
-	return audioS, time.Since(start).Seconds(), nil
+	wallS = time.Since(start).Seconds()
+	// WER over all calls with a reference script: segments in time order vs the written turns.
+	var errs, words int
+	for i, ref := range refs {
+		var t0s []float64
+		for t := range hyp[i] {
+			t0s = append(t0s, t)
+		}
+		sort.Float64s(t0s)
+		var parts []string
+		for _, t := range t0s {
+			parts = append(parts, hyp[i][t])
+		}
+		r := WERWords(ref)
+		if len(r) == 0 {
+			continue
+		}
+		errs += editDistance(r, WERWords(strings.Join(parts, " ")))
+		words += len(r)
+		werCalls++
+	}
+	if words > 0 {
+		wer = float64(errs) / float64(words)
+	}
+	return audioS, wallS, wer, werCalls, nil
+}
+
+// WERWords lowercases and splits text into words of letters and digits (punctuation dropped).
+func WERWords(s string) []string {
+	return strings.FieldsFunc(strings.ToLower(s), func(r rune) bool { return !unicode.IsLetter(r) && !unicode.IsDigit(r) })
+}
+
+// editDistance is the word-level Levenshtein distance (substitutions + insertions + deletions).
+func editDistance(a, b []string) int {
+	prev := make([]int, len(b)+1)
+	cur := make([]int, len(b)+1)
+	for j := range prev {
+		prev[j] = j
+	}
+	for i := 1; i <= len(a); i++ {
+		cur[0] = i
+		for j := 1; j <= len(b); j++ {
+			d := prev[j-1]
+			if a[i-1] != b[j-1] {
+				d = 1 + min(prev[j-1], prev[j], cur[j-1])
+			}
+			cur[j] = min(d, prev[j]+1, cur[j-1]+1)
+		}
+		prev, cur = cur, prev
+	}
+	return prev[len(b)]
 }
