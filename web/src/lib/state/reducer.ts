@@ -167,7 +167,8 @@ export function reduce(prev: CoreState, e: Envelope): CoreState {
 			const lastT = c.segments.length ? c.segments[c.segments.length - 1].t1 : null;
 			const h: ShownHint = { ...d, at_st: e.st, at_call_s: lastT };
 			let hints = c.hints.filter((x) => x.hint_id !== d.hint_id && x.hint_id !== d.replaces);
-			hints = [h, ...hints].slice(0, MAX_HINTS);
+			// Best match on top: a later, weaker card must not push the strong one down.
+			hints = [h, ...hints].sort((a, b) => b.score - a.score).slice(0, MAX_HINTS);
 			return { ...c, hints, hintLog: [...c.hintLog, h] };
 		});
 	}

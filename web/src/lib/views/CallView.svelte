@@ -19,7 +19,8 @@
 
 	const elapsed = $derived.by(() => {
 		if (!call) return 0;
-		if (audioUrl && app.deck.src === audioUrl && (app.deck.playing || app.deck.time > 0)) return app.deck.time;
+		// A blocked or not-yet-started player reports 0; fall back to the scenario clock then.
+		if (audioUrl && app.deck.src === audioUrl && app.deck.time > 0) return app.deck.time;
 		if (call.ended) return call.ended.duration_s;
 		const last = call.segments.at(-1)?.t1 ?? 0;
 		return Math.max(last, (core.st ?? call.startedSt) - call.startedSt);

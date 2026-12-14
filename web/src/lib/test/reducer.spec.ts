@@ -18,8 +18,8 @@ const started = ev(
 	{ agent: { id: 'a', name: 'Petr N', short: 'Petr N.' }, customer: { name: 'x', customer_no: '1', region: 'praha', device: null, firmware: null, tariff: null }, hero: 'H2', audio: null },
 	'c1'
 );
-const hint = (id: string, replaces: string | null = null) =>
-	ev('assist.hint', { hint_id: id, solution_id: 's', source: 'call', verified: false, title: id, steps: [], source_call: 'c0', agent_name: 'Jana K.', age_s: 120, score: 0.8, replaces }, 'c1');
+const hint = (id: string, replaces: string | null = null, score = 0.8) =>
+	ev('assist.hint', { hint_id: id, solution_id: 's', source: 'call', verified: false, title: id, steps: [], source_call: 'c0', agent_name: 'Jana K.', age_s: 120, score, replaces }, 'c1');
 
 describe('reducer', () => {
 	it('does not mutate input state', () => {
@@ -36,6 +36,11 @@ describe('reducer', () => {
 		s = reduce(s, hint('h4', 'h3'));
 		expect(s.calls.c1.hints.map((h) => h.hint_id)).toEqual(['h4', 'h2']);
 		expect(s.calls.c1.hintLog).toHaveLength(4);
+	});
+
+	it('keeps the best match on top when a weaker card arrives later', () => {
+		const s = reduceAll(initialCore(), [started, hint('strong', null, 0.9), hint('weak', null, 0.82)]);
+		expect(s.calls.c1.hints.map((h) => h.hint_id)).toEqual(['strong', 'weak']);
 	});
 
 	it('replaces segments with the same seq and keeps order', () => {
