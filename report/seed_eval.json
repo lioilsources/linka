@@ -1,0 +1,12 @@
+{
+  "n": 600,
+  "topic_match": 0.765,
+  "resolved_match": 0.8483333333333334,
+  "failed": 0,
+  "wall_s": 485.152527905,
+  "tokens_in": 922025,
+  "tokens_out": 445404,
+  "calls_per_h": 4452.208070165842,
+  "model": "qwen3-30b-a3b",
+  "created": "2026-12-13T03:39:21+01:00"
+}

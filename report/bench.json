@@ -1,0 +1,22 @@
+{
+  "calls_per_hour": 2604,
+  "audio_s_per_gpu_s": 23.872,
+  "gen_tokens_per_s": 562,
+  "index_p50_ms": 19616,
+  "index_p95_ms": 22942,
+  "hint_first_p50_ms": 11,
+  "concurrency": 16,
+  "measured_at": "2026-12-14T09:05:55+01:00",
+  "calls_per_hour_with_asr": 210,
+  "index_single_p50_ms": 6671,
+  "calls": 128,
+  "failed": 0,
+  "wall_s": 176.927,
+  "audio_s": 526.52,
+  "audio_wall_s": 22.056,
+  "asr_wer": 0.139,
+  "asr_wer_calls": 5,
+  "avg_call_duration_s": 377,
+  "model": "qwen3-30b-a3b",
+  "note": "Syntetická data. Index = analýza + maskování + embeddingy (bez zápisu do DB) při plném souběhu."
+}

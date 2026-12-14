@@ -1,0 +1,368 @@
+{
+  "n": 314,
+  "thresholds": [
+    {
+      "tau": 0.6,
+      "pair_precision": 0.811,
+      "pair_recall": 0.933,
+      "f1": 0.868,
+      "clusters": 38,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.61,
+      "pair_precision": 0.811,
+      "pair_recall": 0.933,
+      "f1": 0.868,
+      "clusters": 38,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.62,
+      "pair_precision": 0.811,
+      "pair_recall": 0.933,
+      "f1": 0.868,
+      "clusters": 38,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.63,
+      "pair_precision": 0.811,
+      "pair_recall": 0.933,
+      "f1": 0.868,
+      "clusters": 38,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.64,
+      "pair_precision": 0.823,
+      "pair_recall": 0.93,
+      "f1": 0.873,
+      "clusters": 39,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.65,
+      "pair_precision": 0.825,
+      "pair_recall": 0.93,
+      "f1": 0.874,
+      "clusters": 40,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.66,
+      "pair_precision": 0.825,
+      "pair_recall": 0.93,
+      "f1": 0.874,
+      "clusters": 40,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.67,
+      "pair_precision": 0.826,
+      "pair_recall": 0.93,
+      "f1": 0.875,
+      "clusters": 41,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.68,
+      "pair_precision": 0.835,
+      "pair_recall": 0.927,
+      "f1": 0.879,
+      "clusters": 43,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.69,
+      "pair_precision": 0.835,
+      "pair_recall": 0.927,
+      "f1": 0.879,
+      "clusters": 43,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.7,
+      "pair_precision": 0.837,
+      "pair_recall": 0.927,
+      "f1": 0.88,
+      "clusters": 45,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.71,
+      "pair_precision": 0.846,
+      "pair_recall": 0.923,
+      "f1": 0.883,
+      "clusters": 50,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.72,
+      "pair_precision": 0.845,
+      "pair_recall": 0.908,
+      "f1": 0.875,
+      "clusters": 54,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.73,
+      "pair_precision": 0.846,
+      "pair_recall": 0.9,
+      "f1": 0.872,
+      "clusters": 57,
+      "incident_a_purity": 0.919,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.74,
+      "pair_precision": 0.868,
+      "pair_recall": 0.887,
+      "f1": 0.877,
+      "clusters": 63,
+      "incident_a_purity": 0.934,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.75,
+      "pair_precision": 0.868,
+      "pair_recall": 0.882,
+      "f1": 0.875,
+      "clusters": 66,
+      "incident_a_purity": 0.934,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.76,
+      "pair_precision": 0.872,
+      "pair_recall": 0.872,
+      "f1": 0.872,
+      "clusters": 72,
+      "incident_a_purity": 0.934,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.77,
+      "pair_precision": 0.87,
+      "pair_recall": 0.855,
+      "f1": 0.862,
+      "clusters": 80,
+      "incident_a_purity": 0.934,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.78,
+      "pair_precision": 0.894,
+      "pair_recall": 0.841,
+      "f1": 0.867,
+      "clusters": 87,
+      "incident_a_purity": 0.95,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.79,
+      "pair_precision": 0.892,
+      "pair_recall": 0.829,
+      "f1": 0.859,
+      "clusters": 93,
+      "incident_a_purity": 0.95,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.8,
+      "pair_precision": 0.89,
+      "pair_recall": 0.813,
+      "f1": 0.85,
+      "clusters": 100,
+      "incident_a_purity": 0.95,
+      "incident_a_in_main_cluster": 1,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.81,
+      "pair_precision": 0.905,
+      "pair_recall": 0.596,
+      "f1": 0.719,
+      "clusters": 113,
+      "incident_a_purity": 0.958,
+      "incident_a_in_main_cluster": 0.807,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.82,
+      "pair_precision": 0.926,
+      "pair_recall": 0.587,
+      "f1": 0.719,
+      "clusters": 127,
+      "incident_a_purity": 0.958,
+      "incident_a_in_main_cluster": 0.807,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.83,
+      "pair_precision": 0.928,
+      "pair_recall": 0.57,
+      "f1": 0.706,
+      "clusters": 135,
+      "incident_a_purity": 0.958,
+      "incident_a_in_main_cluster": 0.807,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.84,
+      "pair_precision": 0.931,
+      "pair_recall": 0.543,
+      "f1": 0.686,
+      "clusters": 143,
+      "incident_a_purity": 0.957,
+      "incident_a_in_main_cluster": 0.789,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.85,
+      "pair_precision": 0.93,
+      "pair_recall": 0.499,
+      "f1": 0.65,
+      "clusters": 158,
+      "incident_a_purity": 0.957,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.86,
+      "pair_precision": 0.931,
+      "pair_recall": 0.482,
+      "f1": 0.635,
+      "clusters": 172,
+      "incident_a_purity": 0.957,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.87,
+      "pair_precision": 0.927,
+      "pair_recall": 0.454,
+      "f1": 0.609,
+      "clusters": 190,
+      "incident_a_purity": 0.957,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.88,
+      "pair_precision": 0.96,
+      "pair_recall": 0.437,
+      "f1": 0.601,
+      "clusters": 207,
+      "incident_a_purity": 0.978,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.89,
+      "pair_precision": 0.961,
+      "pair_recall": 0.43,
+      "f1": 0.594,
+      "clusters": 215,
+      "incident_a_purity": 0.978,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": false
+    },
+    {
+      "tau": 0.9,
+      "pair_precision": 1,
+      "pair_recall": 0.413,
+      "f1": 0.585,
+      "clusters": 228,
+      "incident_a_purity": 1,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": true
+    },
+    {
+      "tau": 0.91,
+      "pair_precision": 1,
+      "pair_recall": 0.406,
+      "f1": 0.578,
+      "clusters": 236,
+      "incident_a_purity": 1,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": true
+    },
+    {
+      "tau": 0.92,
+      "pair_precision": 1,
+      "pair_recall": 0.401,
+      "f1": 0.572,
+      "clusters": 242,
+      "incident_a_purity": 1,
+      "incident_a_in_main_cluster": 0.772,
+      "incident_a_cluster_emerging": true
+    },
+    {
+      "tau": 0.93,
+      "pair_precision": 1,
+      "pair_recall": 0.265,
+      "f1": 0.419,
+      "clusters": 252,
+      "incident_a_purity": 1,
+      "incident_a_in_main_cluster": 0.614,
+      "incident_a_cluster_emerging": true
+    },
+    {
+      "tau": 0.94,
+      "pair_precision": 1,
+      "pair_recall": 0.198,
+      "f1": 0.331,
+      "clusters": 260,
+      "incident_a_purity": 1,
+      "incident_a_in_main_cluster": 0.526,
+      "incident_a_cluster_emerging": true
+    },
+    {
+      "tau": 0.95,
+      "pair_precision": 1,
+      "pair_recall": 0.12,
+      "f1": 0.214,
+      "clusters": 268,
+      "incident_a_purity": 1,
+      "incident_a_in_main_cluster": 0.386,
+      "incident_a_cluster_emerging": true
+    }
+  ],
+  "chosen_tau": null,
+  "rule": "nejvyšší F1 párů, při kterém incident A tvoří nový (emerging) cluster s ≥ 80 % jeho hovorů",
+  "measured_at": "2026-12-14T09:05:54+01:00"
+}

@@ -1,0 +1,1488 @@
+{
+  "n": 164,
+  "expected_non_null": 162,
+  "thresholds": [
+    {
+      "tau": 0.4,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.41,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.42,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.43,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.44,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.45,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.46,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.47,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.48,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.49,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.5,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.51,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.52,
+      "shown": 164,
+      "correct": 94,
+      "precision": 0.573,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.53,
+      "shown": 163,
+      "correct": 94,
+      "precision": 0.577,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.54,
+      "shown": 162,
+      "correct": 94,
+      "precision": 0.58,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.55,
+      "shown": 161,
+      "correct": 94,
+      "precision": 0.584,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.56,
+      "shown": 158,
+      "correct": 94,
+      "precision": 0.595,
+      "coverage": 0.58,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.57,
+      "shown": 155,
+      "correct": 93,
+      "precision": 0.6,
+      "coverage": 0.574,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.58,
+      "shown": 152,
+      "correct": 93,
+      "precision": 0.612,
+      "coverage": 0.574,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.59,
+      "shown": 147,
+      "correct": 93,
+      "precision": 0.633,
+      "coverage": 0.574,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.6,
+      "shown": 143,
+      "correct": 93,
+      "precision": 0.65,
+      "coverage": 0.574,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.61,
+      "shown": 140,
+      "correct": 93,
+      "precision": 0.664,
+      "coverage": 0.574,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.62,
+      "shown": 134,
+      "correct": 92,
+      "precision": 0.687,
+      "coverage": 0.568,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.63,
+      "shown": 126,
+      "correct": 89,
+      "precision": 0.706,
+      "coverage": 0.549,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.64,
+      "shown": 118,
+      "correct": 88,
+      "precision": 0.746,
+      "coverage": 0.543,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.65,
+      "shown": 110,
+      "correct": 87,
+      "precision": 0.791,
+      "coverage": 0.537,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.66,
+      "shown": 101,
+      "correct": 84,
+      "precision": 0.832,
+      "coverage": 0.519,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.67,
+      "shown": 96,
+      "correct": 82,
+      "precision": 0.854,
+      "coverage": 0.506,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.68,
+      "shown": 86,
+      "correct": 74,
+      "precision": 0.86,
+      "coverage": 0.457,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.69,
+      "shown": 82,
+      "correct": 72,
+      "precision": 0.878,
+      "coverage": 0.444,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.7,
+      "shown": 77,
+      "correct": 67,
+      "precision": 0.87,
+      "coverage": 0.414,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.71,
+      "shown": 70,
+      "correct": 61,
+      "precision": 0.871,
+      "coverage": 0.377,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.72,
+      "shown": 66,
+      "correct": 59,
+      "precision": 0.894,
+      "coverage": 0.364,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.73,
+      "shown": 61,
+      "correct": 55,
+      "precision": 0.902,
+      "coverage": 0.34,
+      "false_on_null": 2
+    },
+    {
+      "tau": 0.74,
+      "shown": 56,
+      "correct": 52,
+      "precision": 0.929,
+      "coverage": 0.321,
+      "false_on_null": 1
+    },
+    {
+      "tau": 0.75,
+      "shown": 46,
+      "correct": 42,
+      "precision": 0.913,
+      "coverage": 0.259,
+      "false_on_null": 1
+    },
+    {
+      "tau": 0.76,
+      "shown": 41,
+      "correct": 39,
+      "precision": 0.951,
+      "coverage": 0.241,
+      "false_on_null": 1
+    },
+    {
+      "tau": 0.77,
+      "shown": 34,
+      "correct": 32,
+      "precision": 0.941,
+      "coverage": 0.198,
+      "false_on_null": 1
+    },
+    {
+      "tau": 0.78,
+      "shown": 29,
+      "correct": 28,
+      "precision": 0.966,
+      "coverage": 0.173,
+      "false_on_null": 0
+    },
+    {
+      "tau": 0.79,
+      "shown": 22,
+      "correct": 22,
+      "precision": 1,
+      "coverage": 0.136,
+      "false_on_null": 0
+    },
+    {
+      "tau": 0.8,
+      "shown": 17,
+      "correct": 17,
+      "precision": 1,
+      "coverage": 0.105,
+      "false_on_null": 0
+    }
+  ],
+  "chosen_tau": 0.73,
+  "rule": "nejnižší práh s přesností první karty ≥ 0,9",
+  "rows": [
+    {
+      "id": "e-001",
+      "expected": "A",
+      "top_solution": "sol-s-00119",
+      "top_key": "internet_porucha/restart",
+      "score": 0.636
+    },
+    {
+      "id": "e-002",
+      "expected": "A",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.685
+    },
+    {
+      "id": "e-003",
+      "expected": "A",
+      "top_solution": "sol-c-00452",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.641
+    },
+    {
+      "id": "e-004",
+      "expected": "A",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.606
+    },
+    {
+      "id": "e-005",
+      "expected": "A",
+      "top_solution": "sol-c-00455",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.56
+    },
+    {
+      "id": "e-006",
+      "expected": "A",
+      "top_solution": "sol-c-00442",
+      "top_key": "internet_porucha/kabel",
+      "score": 0.608
+    },
+    {
+      "id": "e-007",
+      "expected": "A",
+      "top_solution": "sol-c-00452",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.627
+    },
+    {
+      "id": "e-008",
+      "expected": "A",
+      "top_solution": "sol-c-00452",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.579
+    },
+    {
+      "id": "e-009",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.742
+    },
+    {
+      "id": "e-010",
+      "expected": "A",
+      "top_solution": "sol-c-00455",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.61
+    },
+    {
+      "id": "e-011",
+      "expected": "A",
+      "top_solution": "sol-c-00454",
+      "top_key": "vyuctovani/platba_nedorazila",
+      "score": 0.629
+    },
+    {
+      "id": "e-012",
+      "expected": "A",
+      "top_solution": "sol-c-00455",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.594
+    },
+    {
+      "id": "e-013",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.793
+    },
+    {
+      "id": "e-014",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.699
+    },
+    {
+      "id": "e-015",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.682
+    },
+    {
+      "id": "e-016",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.772
+    },
+    {
+      "id": "e-017",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.762
+    },
+    {
+      "id": "e-018",
+      "expected": "A",
+      "top_solution": "sol-s-00290",
+      "top_key": "zarizeni_reklamace/splatky",
+      "score": 0.584
+    },
+    {
+      "id": "e-019",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.741
+    },
+    {
+      "id": "e-020",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.781
+    },
+    {
+      "id": "e-021",
+      "expected": "B",
+      "top_solution": "sol-c-00483",
+      "top_key": "sit_pokryti/vypadek_bts",
+      "score": 0.619
+    },
+    {
+      "id": "e-022",
+      "expected": "B",
+      "top_solution": "sol-s-00500",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.751
+    },
+    {
+      "id": "e-023",
+      "expected": "A",
+      "top_solution": "sol-c-00511",
+      "top_key": "roaming/data_nefunguji",
+      "score": 0.635
+    },
+    {
+      "id": "e-024",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.742
+    },
+    {
+      "id": "e-025",
+      "expected": "A",
+      "top_solution": "sol-c-00524",
+      "top_key": "tarif/data_navic",
+      "score": 0.61
+    },
+    {
+      "id": "e-026",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.677
+    },
+    {
+      "id": "e-027",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.769
+    },
+    {
+      "id": "e-028",
+      "expected": "B",
+      "top_solution": "sol-c-00454",
+      "top_key": "vyuctovani/platba_nedorazila",
+      "score": 0.714
+    },
+    {
+      "id": "e-029",
+      "expected": "A",
+      "top_solution": "sol-c-00492",
+      "top_key": "A",
+      "score": 0.816
+    },
+    {
+      "id": "e-030",
+      "expected": "A",
+      "top_solution": "sol-c-00524",
+      "top_key": "tarif/data_navic",
+      "score": 0.621
+    },
+    {
+      "id": "e-031",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.822
+    },
+    {
+      "id": "e-032",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.637
+    },
+    {
+      "id": "e-033",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.615
+    },
+    {
+      "id": "e-034",
+      "expected": "A",
+      "top_solution": "sol-c-00572",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.629
+    },
+    {
+      "id": "e-035",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.657
+    },
+    {
+      "id": "e-036",
+      "expected": "B",
+      "top_solution": "sol-c-00566",
+      "top_key": "B",
+      "score": 0.8
+    },
+    {
+      "id": "e-037",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.783
+    },
+    {
+      "id": "e-038",
+      "expected": "A",
+      "top_solution": "sol-c-00546",
+      "top_key": "A",
+      "score": 0.792
+    },
+    {
+      "id": "e-039",
+      "expected": "A",
+      "top_solution": "sol-c-00454",
+      "top_key": "vyuctovani/platba_nedorazila",
+      "score": 0.622
+    },
+    {
+      "id": "e-040",
+      "expected": "A",
+      "top_solution": "sol-c-00593",
+      "top_key": "A",
+      "score": 0.758
+    },
+    {
+      "id": "e-041",
+      "expected": "B",
+      "top_solution": "sol-c-00572",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.599
+    },
+    {
+      "id": "e-042",
+      "expected": "A",
+      "top_solution": "sol-c-00602",
+      "top_key": "A",
+      "score": 0.629
+    },
+    {
+      "id": "e-043",
+      "expected": "A",
+      "top_solution": "sol-c-00602",
+      "top_key": "A",
+      "score": 0.839
+    },
+    {
+      "id": "e-044",
+      "expected": "A",
+      "top_solution": "sol-c-00572",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.641
+    },
+    {
+      "id": "e-045",
+      "expected": "A",
+      "top_solution": "sol-c-00602",
+      "top_key": "A",
+      "score": 0.742
+    },
+    {
+      "id": "e-046",
+      "expected": "A",
+      "top_solution": "sol-c-00525",
+      "top_key": "sit_pokryti/vypadek_bts",
+      "score": 0.527
+    },
+    {
+      "id": "e-047",
+      "expected": "A",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.618
+    },
+    {
+      "id": "e-048",
+      "expected": "A",
+      "top_solution": "sol-c-00572",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.558
+    },
+    {
+      "id": "e-049",
+      "expected": "A",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.613
+    },
+    {
+      "id": "e-050",
+      "expected": "A",
+      "top_solution": "sol-c-00572",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.64
+    },
+    {
+      "id": "e-051",
+      "expected": "A",
+      "top_solution": "sol-c-00602",
+      "top_key": "A",
+      "score": 0.745
+    },
+    {
+      "id": "e-052",
+      "expected": "A",
+      "top_solution": "sol-c-00637",
+      "top_key": "A",
+      "score": 0.758
+    },
+    {
+      "id": "e-053",
+      "expected": "A",
+      "top_solution": "sol-c-00649",
+      "top_key": "A",
+      "score": 0.732
+    },
+    {
+      "id": "e-054",
+      "expected": "A",
+      "top_solution": "sol-c-00645",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.638
+    },
+    {
+      "id": "e-055",
+      "expected": "A",
+      "top_solution": "sol-c-00654",
+      "top_key": "upominky_blokace/splatkovy_kalendar",
+      "score": 0.651
+    },
+    {
+      "id": "e-056",
+      "expected": "A",
+      "top_solution": "sol-c-00645",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.671
+    },
+    {
+      "id": "e-057",
+      "expected": "A",
+      "top_solution": "sol-c-00649",
+      "top_key": "A",
+      "score": 0.8
+    },
+    {
+      "id": "e-058",
+      "expected": "A",
+      "top_solution": "sol-c-00649",
+      "top_key": "A",
+      "score": 0.781
+    },
+    {
+      "id": "e-059",
+      "expected": "A",
+      "top_solution": "sol-c-00658",
+      "top_key": "internet_porucha/kabel",
+      "score": 0.595
+    },
+    {
+      "id": "e-060",
+      "expected": "B",
+      "top_solution": "sol-c-00592",
+      "top_key": "B",
+      "score": 0.706
+    },
+    {
+      "id": "e-061",
+      "expected": "A",
+      "top_solution": "sol-c-00649",
+      "top_key": "A",
+      "score": 0.798
+    },
+    {
+      "id": "e-062",
+      "expected": "B",
+      "top_solution": "sol-c-00592",
+      "top_key": "B",
+      "score": 0.754
+    },
+    {
+      "id": "e-063",
+      "expected": "A",
+      "top_solution": "sol-c-00700",
+      "top_key": "B",
+      "score": 0.632
+    },
+    {
+      "id": "e-064",
+      "expected": "A",
+      "top_solution": "sol-c-00701",
+      "top_key": "internet_porucha/restart",
+      "score": 0.65
+    },
+    {
+      "id": "e-065",
+      "expected": "tarif/data_navic",
+      "top_solution": "sol-c-00645",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.647
+    },
+    {
+      "id": "e-066",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00209",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.848
+    },
+    {
+      "id": "e-067",
+      "expected": "sim_esim/aktivace_esim",
+      "top_solution": "sol-KB-07",
+      "top_key": "sim_esim/aktivace_esim",
+      "score": 0.785
+    },
+    {
+      "id": "e-068",
+      "expected": "sim_esim/puk",
+      "top_solution": "sol-s-00383",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.649
+    },
+    {
+      "id": "e-069",
+      "expected": "tv/pin",
+      "top_solution": "sol-s-00453",
+      "top_key": "tv/nenaladeno",
+      "score": 0.734
+    },
+    {
+      "id": "e-070",
+      "expected": "smlouva_vypoved/vypoved",
+      "top_solution": "sol-s-00297",
+      "top_key": "smlouva_vypoved/vypoved",
+      "score": 0.672
+    },
+    {
+      "id": "e-071",
+      "expected": "sit_pokryti/volte",
+      "top_solution": "sol-KB-14",
+      "top_key": "sit_pokryti/volte",
+      "score": 0.774
+    },
+    {
+      "id": "e-072",
+      "expected": "roaming/poplatek",
+      "top_solution": "sol-c-00530",
+      "top_key": "roaming/poplatek",
+      "score": 0.741
+    },
+    {
+      "id": "e-073",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-c-00405",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.796
+    },
+    {
+      "id": "e-074",
+      "expected": "tarif/rodinny",
+      "top_solution": "sol-s-00175",
+      "top_key": "tarif/rodinny",
+      "score": 0.768
+    },
+    {
+      "id": "e-075",
+      "expected": "sim_esim/aktivace_esim",
+      "top_solution": "sol-c-00654",
+      "top_key": "upominky_blokace/splatkovy_kalendar",
+      "score": 0.598
+    },
+    {
+      "id": "e-076",
+      "expected": "roaming/data_nefunguji",
+      "top_solution": "sol-c-00622",
+      "top_key": "tarif/data_navic",
+      "score": 0.603
+    },
+    {
+      "id": "e-077",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00209",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.83
+    },
+    {
+      "id": "e-078",
+      "expected": "internet_porucha/odstavka",
+      "top_solution": "sol-s-00388",
+      "top_key": "internet_porucha/restart",
+      "score": 0.756
+    },
+    {
+      "id": "e-079",
+      "expected": "tarif/rodinny",
+      "top_solution": "sol-s-00498",
+      "top_key": "tarif/rodinny",
+      "score": 0.744
+    },
+    {
+      "id": "e-080",
+      "expected": "zarizeni_reklamace/splatky",
+      "top_solution": "sol-s-00290",
+      "top_key": "zarizeni_reklamace/splatky",
+      "score": 0.678
+    },
+    {
+      "id": "e-081",
+      "expected": "zarizeni_reklamace/splatky",
+      "top_solution": "sol-c-00455",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.583
+    },
+    {
+      "id": "e-082",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00209",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.803
+    },
+    {
+      "id": "e-083",
+      "expected": "tv/nenaladeno",
+      "top_solution": "sol-s-00284",
+      "top_key": "tv/nenaladeno",
+      "score": 0.696
+    },
+    {
+      "id": "e-084",
+      "expected": "ostatni/stiznost",
+      "top_solution": "sol-c-00483",
+      "top_key": "sit_pokryti/vypadek_bts",
+      "score": 0.718
+    },
+    {
+      "id": "e-085",
+      "expected": "tv/archiv",
+      "top_solution": "sol-c-00654",
+      "top_key": "upominky_blokace/splatkovy_kalendar",
+      "score": 0.563
+    },
+    {
+      "id": "e-086",
+      "expected": "tv/nenaladeno",
+      "top_solution": "sol-c-00611",
+      "top_key": "tv/nenaladeno",
+      "score": 0.761
+    },
+    {
+      "id": "e-087",
+      "expected": "smlouva_vypoved/prevod",
+      "top_solution": "sol-s-00333",
+      "top_key": "smlouva_vypoved/prevod",
+      "score": 0.787
+    },
+    {
+      "id": "e-088",
+      "expected": "sim_esim/aktivace_esim",
+      "top_solution": "sol-s-00573",
+      "top_key": "sim_esim/aktivace_esim",
+      "score": 0.852
+    },
+    {
+      "id": "e-089",
+      "expected": "tarif/data_navic",
+      "top_solution": "sol-s-00250",
+      "top_key": "roaming/poplatek",
+      "score": 0.573
+    },
+    {
+      "id": "e-090",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-s-00414",
+      "top_key": "tarif/zmena_tarifu",
+      "score": 0.707
+    },
+    {
+      "id": "e-091",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-c-00418",
+      "top_key": "tarif/zmena_tarifu",
+      "score": 0.862
+    },
+    {
+      "id": "e-092",
+      "expected": "tv/nenaladeno",
+      "top_solution": "sol-KB-15",
+      "top_key": "tv/nenaladeno",
+      "score": 0.671
+    },
+    {
+      "id": "e-093",
+      "expected": "sim_esim/puk",
+      "top_solution": "sol-c-00719",
+      "top_key": "tv/pin",
+      "score": 0.657
+    },
+    {
+      "id": "e-094",
+      "expected": "roaming/data_nefunguji",
+      "top_solution": "sol-c-00511",
+      "top_key": "roaming/data_nefunguji",
+      "score": 0.725
+    },
+    {
+      "id": "e-095",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00478",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.832
+    },
+    {
+      "id": "e-096",
+      "expected": "prenos_cisla/zpozdeni",
+      "top_solution": "sol-c-00445",
+      "top_key": "prenos_cisla/od_nas",
+      "score": 0.72
+    },
+    {
+      "id": "e-097",
+      "expected": "vyuctovani/vysoka_castka",
+      "top_solution": "sol-s-00271",
+      "top_key": "vyuctovani/vysoka_castka",
+      "score": 0.69
+    },
+    {
+      "id": "e-098",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-c-00650",
+      "top_key": "tarif/zmena_tarifu",
+      "score": 0.715
+    },
+    {
+      "id": "e-099",
+      "expected": "internet_porucha/pomaly",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.683
+    },
+    {
+      "id": "e-100",
+      "expected": "sit_pokryti/vypadek_bts",
+      "top_solution": "sol-s-00058",
+      "top_key": "sit_pokryti/vypadek_bts",
+      "score": 0.568
+    },
+    {
+      "id": "e-101",
+      "expected": "sim_esim/aktivace_esim",
+      "top_solution": "sol-KB-07",
+      "top_key": "sim_esim/aktivace_esim",
+      "score": 0.798
+    },
+    {
+      "id": "e-102",
+      "expected": "tarif/data_navic",
+      "top_solution": "sol-c-00654",
+      "top_key": "upominky_blokace/splatkovy_kalendar",
+      "score": 0.543
+    },
+    {
+      "id": "e-103",
+      "expected": "internet_porucha/pomaly",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.63
+    },
+    {
+      "id": "e-104",
+      "expected": "internet_porucha/restart",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.661
+    },
+    {
+      "id": "e-105",
+      "expected": "tv/nenaladeno",
+      "top_solution": "sol-s-00410",
+      "top_key": "vyuctovani/vysoka_castka",
+      "score": 0.583
+    },
+    {
+      "id": "e-106",
+      "expected": "prenos_cisla/od_nas",
+      "top_solution": "sol-s-00294",
+      "top_key": "prenos_cisla/od_nas",
+      "score": 0.761
+    },
+    {
+      "id": "e-107",
+      "expected": "ostatni/prodejna",
+      "top_solution": "sol-KB-24",
+      "top_key": "ostatni/prodejna",
+      "score": 0.725
+    },
+    {
+      "id": "e-108",
+      "expected": "prenos_cisla/od_nas",
+      "top_solution": "sol-s-00006",
+      "top_key": "prenos_cisla/od_nas",
+      "score": 0.707
+    },
+    {
+      "id": "e-109",
+      "expected": "ostatni/zmena_udaju",
+      "top_solution": "sol-s-00225",
+      "top_key": "ostatni/zmena_udaju",
+      "score": 0.737
+    },
+    {
+      "id": "e-110",
+      "expected": null,
+      "top_solution": "sol-s-00287",
+      "top_key": "internet_porucha/technik",
+      "score": 0.775
+    },
+    {
+      "id": "e-111",
+      "expected": "internet_porucha/odstavka",
+      "top_solution": "sol-s-00485",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.657
+    },
+    {
+      "id": "e-112",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-s-00414",
+      "top_key": "tarif/zmena_tarifu",
+      "score": 0.742
+    },
+    {
+      "id": "e-113",
+      "expected": "vyuctovani/premiove_sms",
+      "top_solution": "sol-s-00561",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.673
+    },
+    {
+      "id": "e-114",
+      "expected": "smlouva_vypoved/prevod",
+      "top_solution": "sol-s-00470",
+      "top_key": "smlouva_vypoved/prevod",
+      "score": 0.728
+    },
+    {
+      "id": "e-115",
+      "expected": null,
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.737
+    },
+    {
+      "id": "e-116",
+      "expected": "sim_esim/ztrata_sim",
+      "top_solution": "sol-s-00081",
+      "top_key": "sim_esim/ztrata_sim",
+      "score": 0.802
+    },
+    {
+      "id": "e-117",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00381",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.781
+    },
+    {
+      "id": "e-118",
+      "expected": "sit_pokryti/slaby_signal",
+      "top_solution": "sol-c-00525",
+      "top_key": "sit_pokryti/vypadek_bts",
+      "score": 0.673
+    },
+    {
+      "id": "e-119",
+      "expected": "tv/archiv",
+      "top_solution": "sol-s-00184",
+      "top_key": "tv/archiv",
+      "score": 0.66
+    },
+    {
+      "id": "e-120",
+      "expected": "upominky_blokace/splatkovy_kalendar",
+      "top_solution": "sol-s-00290",
+      "top_key": "zarizeni_reklamace/splatky",
+      "score": 0.647
+    },
+    {
+      "id": "e-121",
+      "expected": "ostatni/prodejna",
+      "top_solution": "sol-c-00622",
+      "top_key": "tarif/data_navic",
+      "score": 0.558
+    },
+    {
+      "id": "e-122",
+      "expected": "sit_pokryti/slaby_signal",
+      "top_solution": "sol-s-00234",
+      "top_key": "sit_pokryti/slaby_signal",
+      "score": 0.7
+    },
+    {
+      "id": "e-123",
+      "expected": "upominky_blokace/blokace",
+      "top_solution": "sol-s-00092",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.62
+    },
+    {
+      "id": "e-124",
+      "expected": "vyuctovani/premiove_sms",
+      "top_solution": "sol-s-00165",
+      "top_key": "vyuctovani/platba_nedorazila",
+      "score": 0.573
+    },
+    {
+      "id": "e-125",
+      "expected": "vyuctovani/vysoka_castka",
+      "top_solution": "sol-c-00421",
+      "top_key": "vyuctovani/vysoka_castka",
+      "score": 0.73
+    },
+    {
+      "id": "e-126",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-s-00005",
+      "top_key": "tarif/zmena_tarifu",
+      "score": 0.76
+    },
+    {
+      "id": "e-127",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-c-00405",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.836
+    },
+    {
+      "id": "e-128",
+      "expected": "vyuctovani/premiove_sms",
+      "top_solution": "sol-s-00561",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.676
+    },
+    {
+      "id": "e-129",
+      "expected": "sim_esim/puk",
+      "top_solution": "sol-s-00128",
+      "top_key": "sim_esim/puk",
+      "score": 0.812
+    },
+    {
+      "id": "e-130",
+      "expected": "ostatni/zmena_udaju",
+      "top_solution": "sol-KB-23",
+      "top_key": "ostatni/zmena_udaju",
+      "score": 0.675
+    },
+    {
+      "id": "e-131",
+      "expected": "internet_porucha/pomaly",
+      "top_solution": "sol-c-00446",
+      "top_key": "internet_porucha/pomaly",
+      "score": 0.72
+    },
+    {
+      "id": "e-132",
+      "expected": "roaming/poplatek",
+      "top_solution": "sol-c-00575",
+      "top_key": "roaming/poplatek",
+      "score": 0.669
+    },
+    {
+      "id": "e-133",
+      "expected": "zarizeni_reklamace/reklamace_telefonu",
+      "top_solution": "sol-c-00641",
+      "top_key": "zarizeni_reklamace/splatky",
+      "score": 0.651
+    },
+    {
+      "id": "e-134",
+      "expected": "roaming/data_nefunguji",
+      "top_solution": "sol-c-00421",
+      "top_key": "vyuctovani/vysoka_castka",
+      "score": 0.634
+    },
+    {
+      "id": "e-135",
+      "expected": "vyuctovani/vysoka_castka",
+      "top_solution": "sol-s-00501",
+      "top_key": "vyuctovani/vysoka_castka",
+      "score": 0.658
+    },
+    {
+      "id": "e-136",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00500",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.714
+    },
+    {
+      "id": "e-137",
+      "expected": "smlouva_vypoved/udrzeni",
+      "top_solution": "sol-c-00495",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.587
+    },
+    {
+      "id": "e-138",
+      "expected": "upominky_blokace/blokace",
+      "top_solution": "sol-c-00455",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.644
+    },
+    {
+      "id": "e-139",
+      "expected": "zarizeni_reklamace/reklamace_telefonu",
+      "top_solution": "sol-c-00470",
+      "top_key": "zarizeni_reklamace/reklamace_telefonu",
+      "score": 0.676
+    },
+    {
+      "id": "e-140",
+      "expected": "sim_esim/ztrata_sim",
+      "top_solution": "sol-s-00334",
+      "top_key": "sim_esim/ztrata_sim",
+      "score": 0.827
+    },
+    {
+      "id": "e-141",
+      "expected": "vyuctovani/platba_nedorazila",
+      "top_solution": "sol-s-00169",
+      "top_key": "vyuctovani/platba_nedorazila",
+      "score": 0.696
+    },
+    {
+      "id": "e-142",
+      "expected": "tarif/data_navic",
+      "top_solution": "sol-c-00622",
+      "top_key": "tarif/data_navic",
+      "score": 0.624
+    },
+    {
+      "id": "e-143",
+      "expected": "zarizeni_reklamace/splatky",
+      "top_solution": "sol-s-00384",
+      "top_key": "zarizeni_reklamace/splatky",
+      "score": 0.801
+    },
+    {
+      "id": "e-144",
+      "expected": "vyuctovani/vysoka_castka",
+      "top_solution": "sol-c-00645",
+      "top_key": "upominky_blokace/blokace",
+      "score": 0.644
+    },
+    {
+      "id": "e-145",
+      "expected": "zarizeni_reklamace/reklamace_telefonu",
+      "top_solution": "sol-s-00343",
+      "top_key": "zarizeni_reklamace/stav_reklamace",
+      "score": 0.785
+    },
+    {
+      "id": "e-146",
+      "expected": "smlouva_vypoved/vypoved",
+      "top_solution": "sol-s-00580",
+      "top_key": "smlouva_vypoved/vypoved",
+      "score": 0.684
+    },
+    {
+      "id": "e-147",
+      "expected": "sim_esim/ztrata_sim",
+      "top_solution": "sol-c-00435",
+      "top_key": "sim_esim/ztrata_sim",
+      "score": 0.763
+    },
+    {
+      "id": "e-148",
+      "expected": "vyuctovani/vysoka_castka",
+      "top_solution": "sol-c-00557",
+      "top_key": "tarif/data_navic",
+      "score": 0.656
+    },
+    {
+      "id": "e-149",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-c-00463",
+      "top_key": "tarif/data_navic",
+      "score": 0.652
+    },
+    {
+      "id": "e-150",
+      "expected": "prenos_cisla/k_nam",
+      "top_solution": "sol-KB-09",
+      "top_key": "prenos_cisla/k_nam",
+      "score": 0.774
+    },
+    {
+      "id": "e-151",
+      "expected": "tarif/rodinny",
+      "top_solution": "sol-c-00410",
+      "top_key": "tarif/rodinny",
+      "score": 0.743
+    },
+    {
+      "id": "e-152",
+      "expected": "vyuctovani/premiove_sms",
+      "top_solution": "sol-s-00501",
+      "top_key": "vyuctovani/vysoka_castka",
+      "score": 0.532
+    },
+    {
+      "id": "e-153",
+      "expected": "internet_porucha/restart",
+      "top_solution": "sol-s-00374",
+      "top_key": "internet_porucha/odstavka",
+      "score": 0.669
+    },
+    {
+      "id": "e-154",
+      "expected": "tv/archiv",
+      "top_solution": "sol-s-00436",
+      "top_key": "tv/archiv",
+      "score": 0.749
+    },
+    {
+      "id": "e-155",
+      "expected": "roaming/poplatek",
+      "top_solution": "sol-c-00511",
+      "top_key": "roaming/data_nefunguji",
+      "score": 0.669
+    },
+    {
+      "id": "e-156",
+      "expected": "tarif/zmena_tarifu",
+      "top_solution": "sol-c-00618",
+      "top_key": "smlouva_vypoved/prevod",
+      "score": 0.638
+    },
+    {
+      "id": "e-157",
+      "expected": "vyuctovani/platba_nedorazila",
+      "top_solution": "sol-c-00454",
+      "top_key": "vyuctovani/platba_nedorazila",
+      "score": 0.696
+    },
+    {
+      "id": "e-158",
+      "expected": "sit_pokryti/vypadek_bts",
+      "top_solution": "sol-s-00058",
+      "top_key": "sit_pokryti/vypadek_bts",
+      "score": 0.703
+    },
+    {
+      "id": "e-159",
+      "expected": "tarif/rodinny",
+      "top_solution": "sol-s-00030",
+      "top_key": "vyuctovani/premiove_sms",
+      "score": 0.558
+    },
+    {
+      "id": "e-160",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00061",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.701
+    },
+    {
+      "id": "e-161",
+      "expected": "vyuctovani/zmena_inkasa",
+      "top_solution": "sol-s-00209",
+      "top_key": "vyuctovani/zmena_inkasa",
+      "score": 0.851
+    },
+    {
+      "id": "e-162",
+      "expected": "prenos_cisla/zpozdeni",
+      "top_solution": "sol-s-00089",
+      "top_key": "prenos_cisla/k_nam",
+      "score": 0.709
+    },
+    {
+      "id": "e-163",
+      "expected": "internet_porucha/odstavka",
+      "top_solution": "sol-s-00250",
+      "top_key": "roaming/poplatek",
+      "score": 0.587
+    },
+    {
+      "id": "e-164",
+      "expected": "roaming/poplatek",
+      "top_solution": "sol-c-00624",
+      "top_key": "roaming/poplatek",
+      "score": 0.773
+    }
+  ],
+  "embed_model": "qwen3-embed",
+  "measured_at": "2026-12-14T09:05:53+01:00"
+}
