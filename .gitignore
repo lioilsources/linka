@@ -15,3 +15,21 @@ recordings/*.jsonl
 internal/webui/dist/*
 !internal/webui/dist/.keep
 /qa_cache.json
+# devconv:start
+.env.*
+!.env.example
+*.p8
+*.p12
+*.jks
+key.properties
+.DS_Store
+.claude/settings.local.json
+CLAUDE.local.md
+bin/
+*.test
+*.out
+node_modules/
+dist/
+.astro/
+.svelte-kit/
+# devconv:end
